@@ -111,7 +111,13 @@ body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:
 body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
 body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
 body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
-/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+.ovibar{height:6px;border-radius:3px;background:var(--accent-soft);margin:.5rem 0 .2rem;overflow:hidden}.ovibar i{display:block;height:100%;background:var(--accent);opacity:.75}
+details.recdet{margin:1rem 0;border:1px solid var(--border);border-radius:10px;padding:.4rem .9rem;background:var(--card)}details.recdet summary{cursor:pointer;color:var(--accent);font-size:.95rem}
+details.recdet .recnote{margin:.6rem 0}body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}
+/*IDX-CSS*/
+</style>
 </head>
 <body data-lang="both">
 <div class="wrap">
@@ -124,117 +130,126 @@ body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
 <div class="jayjay deva">॥ ज्ञानेश्वर माउली ॥</div>
 
 <h1>ज्ञानेश्वरी</h1>
-<h2 class="catch" style="margin-top:0;border:0;padding:0">Dnyaneshwari — Ovi by Ovi</h2>
-<p class="meta">Sant Dnyaneshwar's 13th-century Marathi commentary on the Bhagavad Gita, deep-dived ovi by ovi: every ovi shown first in the Rajwade (scholarly) recension with the Eknath (popular) recension alongside, IAST transliteration, word-by-word analysis of the archaic Marathi, modern-Marathi bhavarth and English translation, and links to the Gita verses each ovi illuminates. Each ovi is its own page; each adhyaya its own folder.</p>
-<h2 class="catch">Adhyayas · 9038 ovis complete</h2>
+<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="bl-en lang-en">Dnyaneshwari — Ovi by Ovi</span><span class="bl-mr lang-mr">ज्ञानेश्वरी — ओवी ओवी अभ्यास</span></h2>
+<p class="meta"><span class="bl-en lang-en">Sant Dnyaneshwar's 13th-century Marathi commentary on the Bhagavad Gita, deep-dived ovi by ovi: every ovi shown first in the Rajwade (scholarly) recension with the Eknath (popular) recension alongside, IAST transliteration, word-by-word analysis of the archaic Marathi, modern-Marathi bhavarth and English translation, and links to the Gita verses each ovi illuminates. Each ovi is its own page; each adhyaya its own folder.</span><span class="bl-mr lang-mr">संत ज्ञानेश्वरांनी तेराव्या शतकात लिहिलेले भगवद्गीतेवरील मराठी भाष्य, ओवी ओवी अभ्यासासाठी: प्रत्येक ओवी प्रथम राजवाडे (अभ्यासू) पाठात आणि सोबत एकनाथ (लोकप्रिय) पाठात, IAST लिप्यंतरण, जुन्या मराठीचे शब्दशः विश्लेषण, आधुनिक मराठी भावार्थ व इंग्रजी भाषांतर, आणि प्रत्येक ओवी ज्या गीता-श्लोकांवर प्रकाश टाकते त्यांचे दुवे. प्रत्येक ओवीसाठी स्वतंत्र पान; प्रत्येक अध्यायासाठी स्वतंत्र विभाग.</span></p>
+<div class="glance"><h3><span class="bl-en lang-en">At a glance</span><span class="bl-mr lang-mr">एका दृष्टिक्षेपात</span></h3><ul>
+<li><span class="bl-en lang-en">18 adhyayas, 9,038 ovis — one adhyaya for each chapter of the Bhagavad Gita. The longest are adhyaya 18 (1,816 ovis) and 13 (1,170), together about a third of the work; the shortest is adhyaya 5 (180).</span><span class="bl-mr lang-mr">18 अध्याय, 9038 ओव्या — भगवद्गीतेच्या प्रत्येक अध्यायासाठी एक अध्याय. सर्वांत मोठे अध्याय 18 (1816 ओव्या) आणि 13 (1170); दोन्ही मिळून जवळजवळ एक तृतीयांश ग्रंथ; सर्वांत लहान अध्याय 5 (180).</span></li>
+<li><span class="bl-en lang-en">Each ovi page shows the Rajwade recension first and the Eknath recension beside it, with word-by-word analysis, a modern Marathi bhavartha and an English translation, and links to the Gita verses it comments on.</span><span class="bl-mr lang-mr">प्रत्येक ओवीच्या पानावर प्रथम राजवाडे पाठ आणि सोबत एकनाथ पाठ, शब्दशः विश्लेषण, आधुनिक मराठी भावार्थ, इंग्रजी भाषांतर आणि ती ओवी ज्या गीता-श्लोकांवर आहे त्यांचे दुवे दिलेले आहेत.</span></li>
+<li><span class="bl-en lang-en">Adhyaya 1 opens with about 84 ovis of invocation (mangalacharan); the commentary on the Gita's first shloka begins at ovi 85.</span><span class="bl-mr lang-mr">अध्याय 1 ची सुरुवात सुमारे 84 ओव्यांच्या मंगलाचरणाने होते; गीतेच्या पहिल्या श्लोकावरील विवरण ओवी 85 पासून सुरू होते.</span></li></ul></div>
+<div class="glance"><h3><span class="bl-en lang-en">Where to start</span><span class="bl-mr lang-mr">कुठून सुरुवात करावी</span></h3><ul>
+<li><a href="adhyaya-01/index.html"><span class="bl-en lang-en">Adhyaya 1 — the invocation</span><span class="bl-mr lang-mr">अध्याय 1 — मंगलाचरण</span></a>: <span class="bl-en lang-en">the opening salutations and Dnyaneshwar's approach to the Gita.</span><span class="bl-mr lang-mr">सुरुवातीच्या वंदना आणि गीतेकडे पाहण्याचा ज्ञानेश्वरांचा दृष्टिकोन.</span></li>
+<li><a href="adhyaya-02/index.html"><span class="bl-en lang-en">Adhyaya 2 — Sāṅkhya Yoga</span><span class="bl-mr lang-mr">अध्याय 2 — सांख्ययोग</span></a>: <span class="bl-en lang-en">the Self, evenness of mind and the steady-minded.</span><span class="bl-mr lang-mr">आत्मतत्त्व, समत्वबुद्धी आणि स्थितप्रज्ञ.</span></li>
+<li><a href="adhyaya-12/index.html"><span class="bl-en lang-en">Adhyaya 12 — Bhakti Yoga</span><span class="bl-mr lang-mr">अध्याय 12 — भक्तियोग</span></a>: <span class="bl-en lang-en">devotion, in a compact 247 ovis.</span><span class="bl-mr lang-mr">भक्ती, केवळ 247 ओव्यांत.</span></li>
+<li><a href="adhyaya-18/index.html"><span class="bl-en lang-en">Adhyaya 18 — the conclusion</span><span class="bl-mr lang-mr">अध्याय 18 — समारोप</span></a>: <span class="bl-en lang-en">renunciation, one's own dharma and surrender — the largest adhyaya.</span><span class="bl-mr lang-mr">संन्यास, स्वधर्म आणि शरणागती — सर्वांत मोठा अध्याय.</span></li></ul></div>
+<h2 class="catch"><span class="bl-en lang-en">Adhyayas · 9,038 ovis</span><span class="bl-mr lang-mr">अध्याय · 9038 ओव्या</span></h2>
 
 <a class="ch-card" href="adhyaya-01/index.html">
-  <h3>अध्याय पहिला · Arjuna Viṣāda Yoga</h3>
-  <div class="deva">अर्जुनविषादयोगः</div>
-  <p class="meta">The Yoga of Arjuna&#x27;s Despair &middot; 275 ovis complete of 275</p>
-  <p>पहिल्या अध्यायात ज्ञानेश्वर प्रथम मंगलाचरण करतात आणि नंतर ओवी 85 पासून गीता अध्याय 1 च्या श्लोकांचे ओवीबद्ध विवरण देतात.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 1 &middot; The Yoga of Arjuna&#x27;s Despair</span><span class="bl-mr lang-mr">अध्याय पहिला &middot; अर्जुनविषादयोग</span></h3>
+  <p class="meta"><span class="bl-en lang-en">275 ovis &middot; Gita chapter 1 (47 shlokas)</span><span class="bl-mr lang-mr">275 ओव्या &middot; गीता अध्याय 1 (47 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:15%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 1 in 275 ovis. Themes: Invocation (mangalacharan); Salutations to Ganesha, Sharada and the guru Nivruttinath; The greatness of the Mahabharata and the Bhagavad Gita.</span><span class="bl-mr lang-mr">पहिल्या अध्यायात ज्ञानेश्वर प्रथम मंगलाचरण करतात आणि नंतर ओवी 85 पासून गीता अध्याय 1 च्या श्लोकांचे ओवीबद्ध विवरण देतात.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-02/index.html">
-  <h3>अध्याय दुसरा · Sāṅkhya Yoga</h3>
-  <div class="deva">साङ्ख्ययोगः</div>
-  <p class="meta">The Yoga of Knowledge and Discernment &middot; 374 ovis complete of 374</p>
-  <p>दुसऱ्या अध्यायात ज्ञानेश्वर गीता अध्याय 2 च्या 72 श्लोकांचे ओवीबद्ध विवरण देतात — आत्मतत्त्व, समत्वबुद्धी व स्थितप्रज्ञलक्षणे.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 2 &middot; The Yoga of Knowledge and Discernment</span><span class="bl-mr lang-mr">अध्याय दुसरा &middot; सांख्ययोग</span></h3>
+  <p class="meta"><span class="bl-en lang-en">374 ovis &middot; Gita chapter 2 (72 shlokas)</span><span class="bl-mr lang-mr">374 ओव्या &middot; गीता अध्याय 2 (72 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:21%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 2 in 374 ovis. Themes: The Self is deathless; Sāṅkhya-buddhi and evenness of mind; The place of karma-yoga and desireless action.</span><span class="bl-mr lang-mr">दुसऱ्या अध्यायात ज्ञानेश्वर गीता अध्याय 2 च्या 72 श्लोकांचे ओवीबद्ध विवरण देतात — आत्मतत्त्व, समत्वबुद्धी व स्थितप्रज्ञलक्षणे.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-03/index.html">
-  <h3>अध्याय तिसरा · Karma Yoga</h3>
-  <div class="deva">कर्मयोगः</div>
-  <p class="meta">The Yoga of Action &middot; 276 ovis complete of 276</p>
-  <p>तिसऱ्या अध्यायात ज्ञानेश्वर गीता अध्याय 3 च्या 43 श्लोकांचे ओवीबद्ध विवरण देतात — कर्मयोगाचे तत्त्वज्ञान, यज्ञपरंपरा, स्वधर्म व निष्काम कर्म.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 3 &middot; The Yoga of Action</span><span class="bl-mr lang-mr">अध्याय तिसरा &middot; कर्मयोग</span></h3>
+  <p class="meta"><span class="bl-en lang-en">276 ovis &middot; Gita chapter 3 (43 shlokas)</span><span class="bl-mr lang-mr">276 ओव्या &middot; गीता अध्याय 3 (43 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:15%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 3 in 276 ovis. Themes: Knowledge or action?; Two paths: jnana-yoga (Sāṅkhya) and karma-yoga; The wheel of sacrifice.</span><span class="bl-mr lang-mr">तिसऱ्या अध्यायात ज्ञानेश्वर गीता अध्याय 3 च्या 43 श्लोकांचे ओवीबद्ध विवरण देतात — कर्मयोगाचे तत्त्वज्ञान, यज्ञपरंपरा, स्वधर्म व निष्काम कर्म.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-04/index.html">
-  <h3>अध्याय चवथा · Jñāna Karma Saṃnyāsa Yoga</h3>
-  <div class="deva">ज्ञानकर्मसंन्यासयोगः</div>
-  <p class="meta">The Yoga of Knowledge and Renunciation of Action &middot; 225 ovis complete of 225</p>
-  <p>चौथ्या अध्यायात ज्ञानेश्वर गीता अध्याय 4 च्या 42 श्लोकांचे ओवीबद्ध विवरण देतात — 225 ओव्या; ज्ञानयोग, अवतारतत्त्व व यज्ञविवेचन.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 4 &middot; The Yoga of Knowledge</span><span class="bl-mr lang-mr">अध्याय चौथा &middot; ज्ञानयोग</span></h3>
+  <p class="meta"><span class="bl-en lang-en">225 ovis &middot; Gita chapter 4 (42 shlokas)</span><span class="bl-mr lang-mr">225 ओव्या &middot; गीता अध्याय 4 (42 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:12%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 4 in 225 ovis. Themes: The tradition of the imperishable yoga; The mystery of divine births and the principle of avatara; The fourfold order by guṇa and action.</span><span class="bl-mr lang-mr">चौथ्या अध्यायात ज्ञानेश्वर गीता अध्याय 4 च्या 42 श्लोकांचे ओवीबद्ध विवरण देतात — 225 ओव्या; ज्ञानयोग, अवतारतत्त्व व यज्ञविवेचन.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-05/index.html">
-  <h3>अध्याय पाचवा · Karma Saṃnyāsa Yoga</h3>
-  <div class="deva">कर्मसंन्यासयोगः</div>
-  <p class="meta">The Yoga of Renunciation of Action &middot; 180 ovis complete of 180</p>
-  <p>पाचव्या अध्यायात ज्ञानेश्वर गीता अध्याय 5 च्या 29 श्लोकांचे ओवीबद्ध विवरण देतात — 180 ओव्या; कर्मसंन्यासयोग, समदृष्टी व ब्रह्मनिर्वाण.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 5 &middot; The Yoga of Renunciation</span><span class="bl-mr lang-mr">अध्याय पांचवा &middot; कर्मसंन्यासयोग</span></h3>
+  <p class="meta"><span class="bl-en lang-en">180 ovis &middot; Gita chapter 5 (29 shlokas)</span><span class="bl-mr lang-mr">180 ओव्या &middot; गीता अध्याय 5 (29 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:10%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 5 in 180 ovis. Themes: Renunciation versus karma-yoga; The true renouncer; the oneness of Sāṅkhya and yoga; Marks of the even-sighted; sense-pleasure as a source of sorrow.</span><span class="bl-mr lang-mr">पाचव्या अध्यायात ज्ञानेश्वर गीता अध्याय 5 च्या 29 श्लोकांचे ओवीबद्ध विवरण देतात — 180 ओव्या; कर्मसंन्यासयोग, समदृष्टी व ब्रह्मनिर्वाण.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-06/index.html">
-  <h3>अध्याय सहावा · Ātma Saṃyama Yoga</h3>
-  <div class="deva">आत्मसंयमयोगः</div>
-  <p class="meta">The Yoga of Self-Discipline &middot; 496 ovis complete of 496</p>
-  <p>सहाव्या अध्यायात ज्ञानेश्वर गीता अध्याय 6 च्या 47 श्लोकांचे ओवीबद्ध विवरण देतात — 496 ओव्या; आत्मसंयमयोग, ध्यानविधी, मनोनिग्रह व भक्तियोगीचे श्रेष्ठत्व.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 6 &middot; The Yoga of Self-Restraint</span><span class="bl-mr lang-mr">अध्याय सहावा &middot; आत्मसंयमयोग</span></h3>
+  <p class="meta"><span class="bl-en lang-en">496 ovis &middot; Gita chapter 6 (47 shlokas)</span><span class="bl-mr lang-mr">496 ओव्या &middot; गीता अध्याय 6 (47 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:27%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 6 in 496 ovis. Themes: The yogi is the sannyasi; action for the climber, stillness for the one established; The self as friend and as enemy; evenness of mind; The method of meditation; practice and dispassion for the restless mind.</span><span class="bl-mr lang-mr">सहाव्या अध्यायात ज्ञानेश्वर गीता अध्याय 6 च्या 47 श्लोकांचे ओवीबद्ध विवरण देतात — 496 ओव्या; आत्मसंयमयोग, ध्यानविधी, मनोनिग्रह व भक्तियोगीचे श्रेष्ठत्व.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-07/index.html">
-  <h3>अध्याय सातवा · Jñāna Vijñāna Yoga</h3>
-  <div class="deva">ज्ञानविज्ञानयोगः</div>
-  <p class="meta">The Yoga of Knowledge and Realization &middot; 210 ovis complete of 210</p>
-  <p>सातव्या अध्यायात ज्ञानेश्वर गीता अध्याय 7 च्या 30 श्लोकांचे ओवीबद्ध विवरण देतात — 210 ओव्या; ज्ञानविज्ञानयोग, परा-अपरा प्रकृती, मायानदी, चार भक्त व ज्ञानियाचे श्रेष्ठत्व.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 7 &middot; The Yoga of Knowledge and Realization</span><span class="bl-mr lang-mr">अध्याय सातवा &middot; ज्ञानविज्ञानयोग</span></h3>
+  <p class="meta"><span class="bl-en lang-en">210 ovis &middot; Gita chapter 7 (30 shlokas)</span><span class="bl-mr lang-mr">210 ओव्या &middot; गीता अध्याय 7 (30 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:12%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 7 in 210 ovis. Themes: Higher and lower nature; &#x27;nothing is higher than Me&#x27;; The river of maya; Four kinds of devotees; the jnani is best.</span><span class="bl-mr lang-mr">सातव्या अध्यायात ज्ञानेश्वर गीता अध्याय 7 च्या 30 श्लोकांचे ओवीबद्ध विवरण देतात — 210 ओव्या; ज्ञानविज्ञानयोग, परा-अपरा प्रकृती, मायानदी, चार भक्त व ज्ञानियाचे श्रेष्ठत्व.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-08/index.html">
-  <h3>अध्याय आठवा · Akṣara Brahma Yoga</h3>
-  <div class="deva">अक्षरब्रह्मयोगः</div>
-  <p class="meta">The Yoga of the Imperishable Brahman &middot; 271 ovis complete of 271</p>
-  <p>आठव्या अध्यायात ज्ञानेश्वर गीता अध्याय 8 च्या 28 श्लोकांचे ओवीबद्ध विवरण देतात — 271 ओव्या; अक्षरब्रह्मयोग, अंतकाळस्मरण, अभ्यासयोग व दोन मार्ग.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 8 &middot; The Yoga of the Imperishable Brahman</span><span class="bl-mr lang-mr">अध्याय आठवा &middot; अक्षरब्रह्मयोग</span></h3>
+  <p class="meta"><span class="bl-en lang-en">271 ovis &middot; Gita chapter 8 (28 shlokas)</span><span class="bl-mr lang-mr">271 ओव्या &middot; गीता अध्याय 8 (28 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:15%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 8 in 271 ovis. Themes: Arjuna&#x27;s seven questions; &#x27;the imperishable is Brahman, the supreme&#x27;; Remembrance at the time of death; Chanting Om, departure through the crown; the northern and southern paths.</span><span class="bl-mr lang-mr">आठव्या अध्यायात ज्ञानेश्वर गीता अध्याय 8 च्या 28 श्लोकांचे ओवीबद्ध विवरण देतात — 271 ओव्या; अक्षरब्रह्मयोग, अंतकाळस्मरण, अभ्यासयोग व दोन मार्ग.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-09/index.html">
-  <h3>अध्याय नववा · Rāja Vidyā Rāja Guhya Yoga</h3>
-  <div class="deva">राजविद्याराजगुह्ययोगः</div>
-  <p class="meta">The Yoga of Royal Knowledge and Royal Secret &middot; 535 ovis complete of 535</p>
-  <p>नवव्या अध्यायात ज्ञानेश्वर गीता अध्याय 9 च्या 34 श्लोकांचे ओवीबद्ध विवरण देतात — 535 ओव्या; राजविद्याराजगुह्ययोग, भक्तीचे माहात्म्य व समारोप.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 9 &middot; The Yoga of the King of Sciences and the King of Secrets</span><span class="bl-mr lang-mr">अध्याय नववा &middot; राजविद्याराजगुह्ययोग</span></h3>
+  <p class="meta"><span class="bl-en lang-en">535 ovis &middot; Gita chapter 9 (34 shlokas)</span><span class="bl-mr lang-mr">535 ओव्या &middot; गीता अध्याय 9 (34 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:29%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 9 in 535 ovis. Themes: The king of sciences, the king of secrets; &#x27;By Me all this is pervaded&#x27;; &#x27;Those who think of Me alone&#x27;.</span><span class="bl-mr lang-mr">नवव्या अध्यायात ज्ञानेश्वर गीता अध्याय 9 च्या 34 श्लोकांचे ओवीबद्ध विवरण देतात — 535 ओव्या; राजविद्याराजगुह्ययोग, भक्तीचे माहात्म्य व समारोप.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-10/index.html">
-  <h3>अध्याय दहावा · Vibhūti Yoga</h3>
-  <div class="deva">विभूतियोगः</div>
-  <p class="meta">The Yoga of Divine Manifestations &middot; 335 ovis complete of 335</p>
-  <p>दहाव्या अध्यायात ज्ञानेश्वर गीता अध्याय 10 च्या 42 श्लोकांचे ओवीबद्ध विवरण देतात — 335 ओव्या; विभूतियोग, भक्तीचे माहात्म्य व समारोप.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 10 &middot; The Yoga of Divine Manifestations</span><span class="bl-mr lang-mr">अध्याय दहावा &middot; विभूतियोग</span></h3>
+  <p class="meta"><span class="bl-en lang-en">335 ovis &middot; Gita chapter 10 (42 shlokas)</span><span class="bl-mr lang-mr">335 ओव्या &middot; गीता अध्याय 10 (42 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:18%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 10 in 335 ovis. Themes: The divine manifestations (vibhūti); &#x27;I am the source of all&#x27;; &#x27;Out of compassion for them&#x27;.</span><span class="bl-mr lang-mr">दहाव्या अध्यायात ज्ञानेश्वर गीता अध्याय 10 च्या 42 श्लोकांचे ओवीबद्ध विवरण देतात — 335 ओव्या; विभूतियोग, भक्तीचे माहात्म्य व समारोप.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-11/index.html">
-  <h3>अध्याय अकरावा · Viśvarūpa Darśana Yoga</h3>
-  <div class="deva">विश्वरूपदर्शनयोगः</div>
-  <p class="meta">The Yoga of the Vision of the Cosmic Form &middot; 708 ovis complete of 708</p>
-  <p>अकराव्या अध्यायात ज्ञानेश्वर गीता अध्याय 11 च्या 55 श्लोकांचे ओवीबद्ध विवरण देतात — 708 ओव्या; विश्वरूपदर्शन, अर्जुनाचे विस्मयस्तोत्र, कालरूप व अनन्य भक्तीचे माहात्म्य.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 11 &middot; The Yoga of the Vision of the Cosmic Form</span><span class="bl-mr lang-mr">अध्याय अकरावा &middot; विश्वरूपदर्शनयोग</span></h3>
+  <p class="meta"><span class="bl-en lang-en">708 ovis &middot; Gita chapter 11 (55 shlokas)</span><span class="bl-mr lang-mr">708 ओव्या &middot; गीता अध्याय 11 (55 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:39%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 11 in 708 ovis. Themes: The vision of the cosmic form; Countless mouths and eyes, divine weapons (11.9–14); &#x27;I am Time&#x27;; &#x27;be merely the instrument&#x27;.</span><span class="bl-mr lang-mr">अकराव्या अध्यायात ज्ञानेश्वर गीता अध्याय 11 च्या 55 श्लोकांचे ओवीबद्ध विवरण देतात — 708 ओव्या; विश्वरूपदर्शन, अर्जुनाचे विस्मयस्तोत्र, कालरूप व अनन्य भक्तीचे माहात्म्य.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-12/index.html">
-  <h3>अध्याय बारावा · Bhakti Yoga</h3>
-  <div class="deva">भक्तियोगः</div>
-  <p class="meta">The Yoga of Devotion &middot; 247 ovis complete of 247</p>
-  <p>बाराव्या अध्यायात ज्ञानेश्वर गीता अध्याय 12 च्या 20 श्लोकांचे ओवीबद्ध विवरण देतात — 247 ओव्या; सगुण-निर्गुण मीमांसा, भक्तीचे साधनमार्ग व प्रिय भक्ताची लक्षणें.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 12 &middot; The Yoga of Devotion</span><span class="bl-mr lang-mr">अध्याय बारावा &middot; भक्तियोग</span></h3>
+  <p class="meta"><span class="bl-en lang-en">247 ovis &middot; Gita chapter 12 (20 shlokas)</span><span class="bl-mr lang-mr">247 ओव्या &middot; गीता अध्याय 12 (20 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:14%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 12 in 247 ovis. Themes: Saguna and nirguna; The difficulty of worshipping the unmanifest; &#x27;I am their deliverer&#x27;.</span><span class="bl-mr lang-mr">बाराव्या अध्यायात ज्ञानेश्वर गीता अध्याय 12 च्या 20 श्लोकांचे ओवीबद्ध विवरण देतात — 247 ओव्या; सगुण-निर्गुण मीमांसा, भक्तीचे साधनमार्ग व प्रिय भक्ताची लक्षणें.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-13/index.html">
-  <h3>अध्याय तेरावा · Kṣetra Kṣetrajña Vibhāga Yoga</h3>
-  <div class="deva">क्षेत्रक्षेत्रज्ञविभागयोगः</div>
-  <p class="meta">The Yoga of the Field and the Knower of the Field &middot; 1170 ovis complete of 1170</p>
-  <p>तेराव्या अध्यायात ज्ञानेश्वर गीता अध्याय 13 च्या 35 श्लोकांचे ओवीबद्ध विवरण देतात — 1,170 ओव्या; क्षेत्राची व्याख्या, चोवीस तत्त्वें, वीस ज्ञानलक्षणें, अज्ञानाची लक्षणें, ज्ञेयाचे वर्णन व प्रकृति-पुरुष विवेक.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 13 &middot; The Yoga of the Field and the Knower of the Field</span><span class="bl-mr lang-mr">अध्याय तेरावा &middot; क्षेत्रक्षेत्रज्ञविभागयोगः</span></h3>
+  <p class="meta"><span class="bl-en lang-en">1170 ovis &middot; Gita chapter 13 (35 shlokas)</span><span class="bl-mr lang-mr">1170 ओव्या &middot; गीता अध्याय 13 (35 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:64%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 13 in 1170 ovis. Themes: Discrimination of the field and its knower; The twenty marks of knowledge; Marks of ignorance.</span><span class="bl-mr lang-mr">तेराव्या अध्यायात ज्ञानेश्वर गीता अध्याय 13 च्या 35 श्लोकांचे ओवीबद्ध विवरण देतात — 1,170 ओव्या; क्षेत्राची व्याख्या, चोवीस तत्त्वें, वीस ज्ञानलक्षणें, अज्ञानाची लक्षणें, ज्ञेयाचे वर्णन व प्रकृति-पुरुष विवेक.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-14/index.html">
-  <h3>अध्याय चौदावा · Guṇatraya Vibhāga Yoga</h3>
-  <div class="deva">गुणत्रयविभागयोगः</div>
-  <p class="meta">The Yoga of the Division of the Three Guṇas &middot; 415 ovis complete of 415</p>
-  <p>चौदाव्या अध्यायात ज्ञानेश्वर गीता अध्याय 14 च्या 27 श्लोकांचे ओवीबद्ध विवरण देतात — 415 ओव्या; तिन्ही गुणांचे स्वरूप व बंधन, गुणांच्या वाढीची चिन्हें, मृत्युसमयीची गति, गुणातीताची लक्षणें व अनन्य भक्तीने गुणातिक्रमण.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 14 &middot; The Yoga of the Division of the Three Guṇas</span><span class="bl-mr lang-mr">अध्याय चौदावा &middot; गुणत्रयविभागयोगः</span></h3>
+  <p class="meta"><span class="bl-en lang-en">415 ovis &middot; Gita chapter 14 (27 shlokas)</span><span class="bl-mr lang-mr">415 ओव्या &middot; गीता अध्याय 14 (27 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:23%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 14 in 415 ovis. Themes: The three guṇas; Signs of the guṇas increasing; The destination at death according to one&#x27;s guṇa (14.14–15).</span><span class="bl-mr lang-mr">चौदाव्या अध्यायात ज्ञानेश्वर गीता अध्याय 14 च्या 27 श्लोकांचे ओवीबद्ध विवरण देतात — 415 ओव्या; तिन्ही गुणांचे स्वरूप व बंधन, गुणांच्या वाढीची चिन्हें, मृत्युसमयीची गति, गुणातीताची लक्षणें व अनन्य भक्तीने गुणातिक्रमण.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-15/index.html">
-  <h3>अध्याय पंधरावा · Puruṣottama Yoga</h3>
-  <div class="deva">पुरुषोत्तमयोगः</div>
-  <p class="meta">The Yoga of the Supreme Person &middot; 599 ovis complete of 599</p>
-  <p>पंधराव्या अध्यायात ज्ञानेश्वर गीता अध्याय 15 च्या 20 श्लोकांचे ओवीबद्ध विवरण देतात — 599 ओव्या; उलटा अश्वत्थ, गुणफांद्या, अनासक्ती-छेदन, जीवात्मा, हृदयस्थ परमात्मा, क्षराक्षरातीत उत्तम पुरुष व पुरुषोत्तमज्ञानाची फलश्रुती.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 15 &middot; The Yoga of the Supreme Person</span><span class="bl-mr lang-mr">अध्याय पंधरावा &middot; पुरुषोत्तमयोगः</span></h3>
+  <p class="meta"><span class="bl-en lang-en">599 ovis &middot; Gita chapter 15 (20 shlokas)</span><span class="bl-mr lang-mr">599 ओव्या &middot; गीता अध्याय 15 (20 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:33%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 15 in 599 ovis. Themes: The inverted ashvattha tree; The weapon of detachment; The soul is a fragment of the Supreme.</span><span class="bl-mr lang-mr">पंधराव्या अध्यायात ज्ञानेश्वर गीता अध्याय 15 च्या 20 श्लोकांचे ओवीबद्ध विवरण देतात — 599 ओव्या; उलटा अश्वत्थ, गुणफांद्या, अनासक्ती-छेदन, जीवात्मा, हृदयस्थ परमात्मा, क्षराक्षरातीत उत्तम पुरुष व पुरुषोत्तमज्ञानाची फलश्रुती.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-16/index.html">
-  <h3>अध्याय सोळावा · Daivāsura Saṃpad Vibhāga Yoga</h3>
-  <div class="deva">दैवासुरसंपद्विभागयोगः</div>
-  <p class="meta">The Yoga of Divine and Demoniac Natures &middot; 473 ovis complete of 473</p>
-  <p>सोळाव्या अध्यायात ज्ञानेश्वर गीता अध्याय 16 च्या 24 श्लोकांचे ओवीबद्ध विवरण देतात — 473 ओव्या; दैवी व आसुरी संपत्तींची लक्षणे, आसुर स्वभावाचे सविस्तर वर्णन, नरकाची त्रिविध द्वारे व शास्त्रप्रमाण्याची शिकवण.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 16 &middot; The Yoga of the Division between the Divine and the Demoniac Endowments</span><span class="bl-mr lang-mr">अध्याय सोळावा &middot; दैवासुरसंपत्तिविभागयोगः</span></h3>
+  <p class="meta"><span class="bl-en lang-en">473 ovis &middot; Gita chapter 16 (24 shlokas)</span><span class="bl-mr lang-mr">473 ओव्या &middot; गीता अध्याय 16 (24 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:26%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 16 in 473 ovis. Themes: The divine endowment; The demoniac endowment; The threefold gate of hell.</span><span class="bl-mr lang-mr">सोळाव्या अध्यायात ज्ञानेश्वर गीता अध्याय 16 च्या 24 श्लोकांचे ओवीबद्ध विवरण देतात — 473 ओव्या; दैवी व आसुरी संपत्तींची लक्षणे, आसुर स्वभावाचे सविस्तर वर्णन, नरकाची त्रिविध द्वारे व शास्त्रप्रमाण्याची शिकवण.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-17/index.html">
-  <h3>अध्याय सतरावा · Śraddhātraya Vibhāga Yoga</h3>
-  <div class="deva">श्रद्धात्रयविभागयोगः</div>
-  <p class="meta">The Yoga of Threefold Faith &middot; 433 ovis complete of 433</p>
-  <p>सतराव्या अध्यायात ज्ञानेश्वर गीता अध्याय 17 च्या 28 श्लोकांचे ओवीबद्ध विवरण देतात — 433 ओव्या; श्रद्धेचा त्रिविध विभाग, आहार-यज्ञ-तप-दान यांचे सात्त्विक-राजस-तामस भेद, ॐ तत् सत् या ब्रह्मनिर्देशाचे विवरण व श्रद्धेविण कर्म असत् ही शिकवण.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 17 &middot; The Yoga of the Threefold Division of Faith</span><span class="bl-mr lang-mr">अध्याय सतरावा &middot; श्रद्धात्रयविभागयोगः</span></h3>
+  <p class="meta"><span class="bl-en lang-en">433 ovis &middot; Gita chapter 17 (28 shlokas)</span><span class="bl-mr lang-mr">433 ओव्या &middot; गीता अध्याय 17 (28 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:24%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 17 in 433 ovis. Themes: Threefold faith; Threefold food, sacrifice, austerity and charity; Om Tat Sat.</span><span class="bl-mr lang-mr">सतराव्या अध्यायात ज्ञानेश्वर गीता अध्याय 17 च्या 28 श्लोकांचे ओवीबद्ध विवरण देतात — 433 ओव्या; श्रद्धेचा त्रिविध विभाग, आहार-यज्ञ-तप-दान यांचे सात्त्विक-राजस-तामस भेद, ॐ तत् सत् या ब्रह्मनिर्देशाचे विवरण व श्रद्धेविण कर्म असत् ही शिकवण.</span></p>
 </a>
 <a class="ch-card" href="adhyaya-18/index.html">
-  <h3>अध्याय अठरावा · Mokṣa Saṃnyāsa Yoga</h3>
-  <div class="deva">मोक्षसंन्यासयोगः</div>
-  <p class="meta">The Yoga of Liberation and Renunciation &middot; 1816 ovis complete of 1816</p>
-  <p>अठराव्या अध्यायात ज्ञानेश्वर गीता अध्याय 18 च्या 78 श्लोकांचे ओवीबद्ध विवरण देतात — 1811 ओव्या + ग्रंथसमाप्तीचे 5 श्लोक; संन्यास-त्याग विवेक, त्रिविध त्याग, कर्माची पाच कारणे, गुणत्रयानुसार षड्विध त्रैविध्य, वर्णधर्म, सर्वधर्मपरित्यागाची शिकवण, गीतामाहात्म्य व संपूर्ण ग्रंथाची समाप्ती.</p>
+  <h3><span class="bl-en lang-en">Adhyaya 18 &middot; The Yoga of Liberation and Renunciation</span><span class="bl-mr lang-mr">अध्याय अठरावा &middot; मोक्षसंन्यासयोगः</span></h3>
+  <p class="meta"><span class="bl-en lang-en">1816 ovis &middot; Gita chapter 18 (78 shlokas)</span><span class="bl-mr lang-mr">1816 ओव्या &middot; गीता अध्याय 18 (78 श्लोक)</span></p>
+  <div class="ovibar"><i style="width:100%"></i></div>
+  <p><span class="bl-en lang-en">Comments on Gita chapter 18 in 1816 ovis. Themes: Renunciation and relinquishment; Threefold relinquishment; The five causes of action.</span><span class="bl-mr lang-mr">अठराव्या अध्यायात ज्ञानेश्वर गीता अध्याय 18 च्या 78 श्लोकांचे ओवीबद्ध विवरण देतात — 1811 ओव्या + ग्रंथसमाप्तीचे 5 श्लोक; संन्यास-त्याग विवेक, त्रिविध त्याग, कर्माची पाच कारणे, गुणत्रयानुसार षड्विध त्रैविध्य, वर्णधर्म, सर्वधर्मपरित्यागाची शिकवण, गीतामाहात्म्य व संपूर्ण ग्रंथाची समाप्ती.</span></p>
 </a>
 
 <div class="jayjay end deva">॥ ज्ञानेश्वर माउली ॥</div>
