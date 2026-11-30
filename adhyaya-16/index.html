@@ -1,0 +1,2063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>अध्याय सोळावा — Dnyaneshwari</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.rec-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem 1.4rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.rec-block.rajwade{border-top:4px solid var(--accent)}
+.rec-block.eknath{border-top:4px solid var(--gold)}
+.rec-label{font-size:.78rem;text-transform:uppercase;letter-spacing:.07em;
+  color:var(--muted);margin-bottom:.6rem}
+.rec-label b{color:var(--accent)}
+.verse-deva{font-size:1.6rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.02rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.rec-badge{display:inline-block;font-size:.72rem;border:1px solid var(--gold);
+  color:#7a4a12;border-radius:12px;padding:.05rem .55rem;margin:.15rem .25rem .15rem 0}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.gita-link{display:inline-block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.7rem 1.1rem;margin:.3rem .5rem .3rem 0;
+  text-decoration:none;color:var(--ink)}
+.gita-link:hover{border-color:var(--accent)}
+.gita-link .deva{font-size:1.05rem}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.ch-card.pending{opacity:.55}
+.ch-card.pending:hover{border-color:var(--border)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Dnyaneshwari Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ज्ञानेश्वर माउली ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">ज्ञानेश्वरी</a><span>&rsaquo;</span>
+  <span class="here">अध्याय सोळावा</span>
+</div>
+<h1>अध्याय सोळावा</h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">ज्ञानेश्वरी · अध्याय सोळावा</div>
+<p class="meta">दैवासुरसंपत्तिविभागयोगः &middot; 473 ovis complete of 473</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The sixteenth adhyaya of the Dnyaneshwari comments on Bhagavad Gita Chapter 16 (Daivāsura Sampad Vibhāga Yoga) — 473 ovis (Marathi Wikipedia also lists 473; the verified count is 473). Guru-vandana and introduction (ovis 1–67); the marks of the divine endowment — fearlessness, purity of being, steadfastness in knowledge-yoga (16.1–3); the marks of the demoniac endowment — hypocrisy, arrogance, self-conceit (16.4); the divine leads to liberation, the demoniac to bondage (16.5–6); portraits of the demoniac nature (16.7–20); the threefold gate of hell — desire, anger, greed (16.21); abandoning them, one works one&#x27;s own good (16.22); the fate of those who discard the shastra&#x27;s ordinance (16.23); the shastra as the authority (16.24).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वरीचा सोळावा अध्याय गीतेच्या सोळाव्या अध्यायावरील (दैवासुरसंपत्तिविभागयोग) विवरण आहे — 473 ओव्या (मराठी विकिपीडियाही 473 नोंदवते; पडताळलेली संख्या 473). गुरुवंदना व उपोद्घात (ओव्या 1–67); दैवी संपत्तीची लक्षणे — अभय, सत्त्वसंशुद्धी, ज्ञानयोगव्यवस्था (16.1–3); आसुरी संपत्तीची लक्षणे — दंभ, दर्प, अभिमान (16.4); दैवी मोक्षाय, आसुरी बंधाय (16.5–6); आसुर स्वभावाचे वर्णन (16.7–20); नरकाची त्रिविध द्वारे — काम, क्रोध, लोभ (16.21); त्यांचा त्याग करून आत्मश्रेय (16.22); शास्त्रविधीचा त्याग करणाऱ्याची गति (16.23); शास्त्र हेच प्रमाण (16.24).</p></div>
+<div class="recnote"><b>पाठांबद्दल · On the recensions.</b> <div class="lang-en"><div class="trans-label">English</div><p>Each ovi is shown first in the Rajwade recension (archaic readings) and then in the Eknath recension (popular text). No distinct Rajwade readings for Adhyaya 16 are quoted in the available sources (the Marathi Wikipedia Dnyaneshwari article&#x27;s Adhyaya 16 summary quotes no archaic readings) — verification against the 1959 Rajwade print is pending; this note will remain until verified.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रत्येक ओवी प्रथम राजवाडे प्रतीत (प्राचीन पाठ) आणि नंतर एकनाथ प्रतीत (लोकप्रिय पाठ) दाखवली आहे. सोळाव्या अध्यायासाठी राजवाडे प्रतीतील कोणताही भिन्न पाठ उपलब्ध स्रोतांत उद्धृत नाही (मराठी विकिपीडियाच्या ज्ञानेश्वरी लेखातील सोळाव्या अध्यायाच्या सारांशात प्राचीन पाठाचे उद्धरण नाही) — 1959च्या राजवाडे मुद्रित प्रतीशी पडताळणी बाकी आहे; ही नोंद पडताळणी होईपर्यंत कायम राहील.</p></div></div>
+
+<ul class="themes"><li>दैवी संपत्ती — &#x27;अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः&#x27; (16.1)</li><li>आसुरी संपत्ती — &#x27;दम्भो दर्पोऽभिमानश्च क्रोधः पारुष्यमेव च&#x27; (16.4)</li><li>नरकाची त्रिविध द्वारे — &#x27;कामः क्रोधस्तथा लोभस्तस्मादेतत् त्रयं त्यजेत्&#x27; (16.21)</li><li>शास्त्र हेच प्रमाण — &#x27;तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ&#x27; (16.24)</li></ul>
+<form class="goto" data-pat="ovi-{k}.html" data-max="473"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">ovi</span><span class="bl-mr lang-mr">ओवी</span> <input name="k" type="number" min="1" max="473" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2 ><span class="lang-en">Ovis</span><span class="lang-mr"><br>ओवी</span></h2>
+
+<a class="verse-link" href="ovi-1.html">
+  <span class="verse-num">ओवी 1</span>
+  <span><span class="deva verse-first">मावळवीत विश्वाभासु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-2.html">
+  <span class="verse-num">ओवी 2</span>
+  <span><span class="deva verse-first">जो अविद्याराती रुसोनियां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-3.html">
+  <span class="verse-num">ओवी 3</span>
+  <span><span class="deva verse-first">जेणें विवळतिये सवळे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-4.html">
+  <span class="verse-num">ओवी 4</span>
+  <span><span class="deva verse-first">लिंगदेहकमळाचा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-5.html">
+  <span class="verse-num">ओवी 5</span>
+  <span><span class="deva verse-first">शब्दाचिया आसकडीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-6.html">
+  <span class="verse-num">ओवी 6</span>
+  <span><span class="deva verse-first">तया चक्रवाकांचें मिथुन ।</span></span>
+</a>
+<a class="verse-link" href="ovi-7.html">
+  <span class="verse-num">ओवी 7</span>
+  <span><span class="deva verse-first">जेणें पाहालिये पाहांटे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-8.html">
+  <span class="verse-num">ओवी 8</span>
+  <span><span class="deva verse-first">जयाचेनि विवेककिरणसंगें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-9.html">
+  <span class="verse-num">ओवी 9</span>
+  <span><span class="deva verse-first">जयाचा रश्मिपुंजु निबरु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-10.html">
+  <span class="verse-num">ओवी 10</span>
+  <span><span class="deva verse-first">जो प्रत्यग्बोधाचिया माथया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-11.html">
+  <span class="verse-num">ओवी 11</span>
+  <span><span class="deva verse-first">ते वेळीं विश्वस्वप्नासहितें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-12.html">
+  <span class="verse-num">ओवी 12</span>
+  <span><span class="deva verse-first">म्हणौनि अद्वयबोधपाटणीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-13.html">
+  <span class="verse-num">ओवी 13</span>
+  <span><span class="deva verse-first">किंबहुना ऐसैसें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-14.html">
+  <span class="verse-num">ओवी 14</span>
+  <span><span class="deva verse-first">जो निजधामव्योमींचा रावो ।</span></span>
+</a>
+<a class="verse-link" href="ovi-15.html">
+  <span class="verse-num">ओवी 15</span>
+  <span><span class="deva verse-first">न दिसणें दिसणेंनसीं मावळवी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-16.html">
+  <span class="verse-num">ओवी 16</span>
+  <span><span class="deva verse-first">तो अहोरात्रांचा पैलकडु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-17.html">
+  <span class="verse-num">ओवी 17</span>
+  <span><span class="deva verse-first">तया चित्सूर्या श्रीनिवृत्ती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-18.html">
+  <span class="verse-num">ओवी 18</span>
+  <span><span class="deva verse-first">देवाचें महिमान पाहोनियां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-19.html">
+  <span class="verse-num">ओवी 19</span>
+  <span><span class="deva verse-first">जो सर्वनेणिवां जाणिजे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-20.html">
+  <span class="verse-num">ओवी 20</span>
+  <span><span class="deva verse-first">तया तुझिया उद्देशासाठीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-21.html">
+  <span class="verse-num">ओवी 21</span>
+  <span><span class="deva verse-first">तया तूतें मी सेवकपणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-22.html">
+  <span class="verse-num">ओवी 22</span>
+  <span><span class="deva verse-first">परी रंकें अमृताचा सागरु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-23.html">
+  <span class="verse-num">ओवी 23</span>
+  <span><span class="deva verse-first">तेथ शाकुही कीर बहुत म्हणावा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-24.html">
+  <span class="verse-num">ओवी 24</span>
+  <span><span class="deva verse-first">बाळा उचित जाणणें होये ।</span></span>
+</a>
+<a class="verse-link" href="ovi-25.html">
+  <span class="verse-num">ओवी 25</span>
+  <span><span class="deva verse-first">हां गा गांवरसें भरलें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-26.html">
+  <span class="verse-num">ओवी 26</span>
+  <span><span class="deva verse-first">जी भृगूचा कैसा अपकारु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-27.html">
+  <span class="verse-num">ओवी 27</span>
+  <span><span class="deva verse-first">कीं आंधारें खतेलें अंबर ।</span></span>
+</a>
+<a class="verse-link" href="ovi-28.html">
+  <span class="verse-num">ओवी 28</span>
+  <span><span class="deva verse-first">तेवीं भेदबुद्धीचिये तुळे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-29.html">
+  <span class="verse-num">ओवी 29</span>
+  <span><span class="deva verse-first">जिहीं ध्यानाचा डोळां पाहिलासी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-30.html">
+  <span class="verse-num">ओवी 30</span>
+  <span><span class="deva verse-first">परी मी आजि तुझ्या गुणीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-31.html">
+  <span class="verse-num">ओवी 31</span>
+  <span><span class="deva verse-first">मियां गीता येणें नांवें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-32.html">
+  <span class="verse-num">ओवी 32</span>
+  <span><span class="deva verse-first">माझिया सत्यवादाचें तप ।</span></span>
+</a>
+<a class="verse-link" href="ovi-33.html">
+  <span class="verse-num">ओवी 33</span>
+  <span><span class="deva verse-first">पुण्यें पोशिलीं असाधरणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-34.html">
+  <span class="verse-num">ओवी 34</span>
+  <span><span class="deva verse-first">जी जीवित्वाच्या आडवीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-35.html">
+  <span class="verse-num">ओवी 35</span>
+  <span><span class="deva verse-first">जे गीता येणें नांवें नावाणिगी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-36.html">
+  <span class="verse-num">ओवी 36</span>
+  <span><span class="deva verse-first">पैं निर्धना घरीं वानिवसें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-37.html">
+  <span class="verse-num">ओवी 37</span>
+  <span><span class="deva verse-first">कां अंधकाराचिया ठाया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-38.html">
+  <span class="verse-num">ओवी 38</span>
+  <span><span class="deva verse-first">जया देवाची पाहतां थोरी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-39.html">
+  <span class="verse-num">ओवी 39</span>
+  <span><span class="deva verse-first">तैसा मी गीता वाखाणी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-40.html">
+  <span class="verse-num">ओवी 40</span>
+  <span><span class="deva verse-first">म्हणौनि तुझेनि प्रसादें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-41.html">
+  <span class="verse-num">ओवी 41</span>
+  <span><span class="deva verse-first">तरी अध्यायीं पंधरावा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-42.html">
+  <span class="verse-num">ओवी 42</span>
+  <span><span class="deva verse-first">जे वृक्षरूपक परीभाषा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-43.html">
+  <span class="verse-num">ओवी 43</span>
+  <span><span class="deva verse-first">आणि कूटस्थु जो अक्षरु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-44.html">
+  <span class="verse-num">ओवी 44</span>
+  <span><span class="deva verse-first">पाठीं उत्तम पुरुष ।</span></span>
+</a>
+<a class="verse-link" href="ovi-45.html">
+  <span class="verse-num">ओवी 45</span>
+  <span><span class="deva verse-first">आत्मविषयीं आंतुवट ।</span></span>
+</a>
+<a class="verse-link" href="ovi-46.html">
+  <span class="verse-num">ओवी 46</span>
+  <span><span class="deva verse-first">म्हणौनि इये अध्यायीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-47.html">
+  <span class="verse-num">ओवी 47</span>
+  <span><span class="deva verse-first">एवं इयेविषयीं कीर ।</span></span>
+</a>
+<a class="verse-link" href="ovi-48.html">
+  <span class="verse-num">ओवी 48</span>
+  <span><span class="deva verse-first">त्या मज पुरुषोत्तमा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-49.html">
+  <span class="verse-num">ओवी 49</span>
+  <span><span class="deva verse-first">ऐसें हें त्रैलोक्यनायकें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-50.html">
+  <span class="verse-num">ओवी 50</span>
+  <span><span class="deva verse-first">भरूनि प्रपंचाचा घोंटु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-51.html">
+  <span class="verse-num">ओवी 51</span>
+  <span><span class="deva verse-first">येवढेया लाठेपणाचा उपावो ।</span></span>
+</a>
+<a class="verse-link" href="ovi-52.html">
+  <span class="verse-num">ओवी 52</span>
+  <span><span class="deva verse-first">ऐसे आत्मजिज्ञासु जे होते ।</span></span>
+</a>
+<a class="verse-link" href="ovi-53.html">
+  <span class="verse-num">ओवी 53</span>
+  <span><span class="deva verse-first">आतां आवडी जेथ पडे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-54.html">
+  <span class="verse-num">ओवी 54</span>
+  <span><span class="deva verse-first">म्हणौनि जिज्ञासूंच्या पैकीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-55.html">
+  <span class="verse-num">ओवी 55</span>
+  <span><span class="deva verse-first">म्हणौनि तेंचि सम्यक् ज्ञान ।</span></span>
+</a>
+<a class="verse-link" href="ovi-56.html">
+  <span class="verse-num">ओवी 56</span>
+  <span><span class="deva verse-first">कां उपजोंचि जें न लाहे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-57.html">
+  <span class="verse-num">ओवी 57</span>
+  <span><span class="deva verse-first">मग जाणतयां जें विरू ।</span></span>
+</a>
+<a class="verse-link" href="ovi-58.html">
+  <span class="verse-num">ओवी 58</span>
+  <span><span class="deva verse-first">ऐसा ज्ञानजिज्ञासु तुम्हीं समस्तीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-59.html">
+  <span class="verse-num">ओवी 59</span>
+  <span><span class="deva verse-first">ज्ञानासि सुजन्म जोडे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-60.html">
+  <span class="verse-num">ओवी 60</span>
+  <span><span class="deva verse-first">आणि ज्ञानाचेनि कामाकारें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-61.html">
+  <span class="verse-num">ओवी 61</span>
+  <span><span class="deva verse-first">सहज इष्टानिष्टकरणी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-62.html">
+  <span class="verse-num">ओवी 62</span>
+  <span><span class="deva verse-first">तेथ साउमा घेयावया उवावो ।</span></span>
+</a>
+<a class="verse-link" href="ovi-63.html">
+  <span class="verse-num">ओवी 63</span>
+  <span><span class="deva verse-first">तया निरूपणाचेनि नांवें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-64.html">
+  <span class="verse-num">ओवी 64</span>
+  <span><span class="deva verse-first">परी हें असो आतां प्रस्तुतीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-65.html">
+  <span class="verse-num">ओवी 65</span>
+  <span><span class="deva verse-first">जे मुमुक्षुमार्गींची बोळावी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-66.html">
+  <span class="verse-num">ओवी 66</span>
+  <span><span class="deva verse-first">जेथ एक एकातें पोखी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-67.html">
+  <span class="verse-num">ओवी 67</span>
+  <span><span class="deva verse-first">ते दैवी सुखसंभवी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-68.html">
+  <span class="verse-num">ओवी 68</span>
+  <span><span class="deva verse-first">आतां तयाचि दैवगुणांमाजीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-69.html">
+  <span class="verse-num">ओवी 69</span>
+  <span><span class="deva verse-first">तरी न घालूनि महापुरीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-70.html">
+  <span class="verse-num">ओवी 70</span>
+  <span><span class="deva verse-first">तैसा कर्माकर्माचिया मोहरा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-71.html">
+  <span class="verse-num">ओवी 71</span>
+  <span><span class="deva verse-first">अथवा ऐक्यभावाचेनि पैसें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-72.html">
+  <span class="verse-num">ओवी 72</span>
+  <span><span class="deva verse-first">पाणी बुड{ऊं} ये मिठातें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-73.html">
+  <span class="verse-num">ओवी 73</span>
+  <span><span class="deva verse-first">अगा अभय येणें नांवें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-74.html">
+  <span class="verse-num">ओवी 74</span>
+  <span><span class="deva verse-first">आतां सत्त्वशुद्धी जे म्हणिजे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-75.html">
+  <span class="verse-num">ओवी 75</span>
+  <span><span class="deva verse-first">कां पाडिवा वाढी न मगे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-76.html">
+  <span class="verse-num">ओवी 76</span>
+  <span><span class="deva verse-first">नातरी वार्षिया नाहीं मांडिली ।</span></span>
+</a>
+<a class="verse-link" href="ovi-77.html">
+  <span class="verse-num">ओवी 77</span>
+  <span><span class="deva verse-first">तैसी संकल्पविकल्पाची वोढी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-78.html">
+  <span class="verse-num">ओवी 78</span>
+  <span><span class="deva verse-first">इंद्रियवर्गीं दाखविलिया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-79.html">
+  <span class="verse-num">ओवी 79</span>
+  <span><span class="deva verse-first">गांवा गेलिया वल्लभु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-80.html">
+  <span class="verse-num">ओवी 80</span>
+  <span><span class="deva verse-first">तेवीं सत्स्वरूप रुचलेपणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-81.html">
+  <span class="verse-num">ओवी 81</span>
+  <span><span class="deva verse-first">आतां आत्मलाभाविखीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-82.html">
+  <span class="verse-num">ओवी 82</span>
+  <span><span class="deva verse-first">तेथ सगळिये चित्तवृत्ती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-83.html">
+  <span class="verse-num">ओवी 83</span>
+  <span><span class="deva verse-first">कां सुकुळीनें आपुली ।</span></span>
+</a>
+<a class="verse-link" href="ovi-84.html">
+  <span class="verse-num">ओवी 84</span>
+  <span><span class="deva verse-first">तैसे निर्विकल्पपणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-85.html">
+  <span class="verse-num">ओवी 85</span>
+  <span><span class="deva verse-first">आतां देहवाचाचित्तें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-86.html">
+  <span class="verse-num">ओवी 86</span>
+  <span><span class="deva verse-first">पत्र पुष्प छाया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-87.html">
+  <span class="verse-num">ओवी 87</span>
+  <span><span class="deva verse-first">तैसें मनौनि धनधान्यवरी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-88.html">
+  <span class="verse-num">ओवी 88</span>
+  <span><span class="deva verse-first">तयां नांव जाण दान ।</span></span>
+</a>
+<a class="verse-link" href="ovi-89.html">
+  <span class="verse-num">ओवी 89</span>
+  <span><span class="deva verse-first">तरी विषयेंद्रियां मिळणी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-90.html">
+  <span class="verse-num">ओवी 90</span>
+  <span><span class="deva verse-first">तैसा विषयजातांचा वारा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-91.html">
+  <span class="verse-num">ओवी 91</span>
+  <span><span class="deva verse-first">आंतुला चित्ताचें अंगवरीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-92.html">
+  <span class="verse-num">ओवी 92</span>
+  <span><span class="deva verse-first">श्वासोश्वासाहुनी बहुवसें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-93.html">
+  <span class="verse-num">ओवी 93</span>
+  <span><span class="deva verse-first">पैं दमु ऐसा म्हणिपे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-94.html">
+  <span class="verse-num">ओवी 94</span>
+  <span><span class="deva verse-first">तरी ब्राह्मण करूनि धुरे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-95.html">
+  <span class="verse-num">ओवी 95</span>
+  <span><span class="deva verse-first">जया जे सर्वोत्तम ।</span></span>
+</a>
+<a class="verse-link" href="ovi-96.html">
+  <span class="verse-num">ओवी 96</span>
+  <span><span class="deva verse-first">जैसा द्विज षट्कर्में करी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-97.html">
+  <span class="verse-num">ओवी 97</span>
+  <span><span class="deva verse-first">तैसें अधिकारपर्यालोचें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-98.html">
+  <span class="verse-num">ओवी 98</span>
+  <span><span class="deva verse-first">आणि मी कर्ता ऐसा भावो ।</span></span>
+</a>
+<a class="verse-link" href="ovi-99.html">
+  <span class="verse-num">ओवी 99</span>
+  <span><span class="deva verse-first">अर्जुना एवं यज्ञु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-100.html">
+  <span class="verse-num">ओवी 100</span>
+  <span><span class="deva verse-first">आतां चेंडुवें भूमी हाणिजे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-101.html">
+  <span class="verse-num">ओवी 101</span>
+  <span><span class="deva verse-first">नातरी ठेविलें देखावया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-102.html">
+  <span class="verse-num">ओवी 102</span>
+  <span><span class="deva verse-first">हें बहु असो आरिसा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-103.html">
+  <span class="verse-num">ओवी 103</span>
+  <span><span class="deva verse-first">तैसा वेदप्रतिपाद्यु जो ईश्वरु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-104.html">
+  <span class="verse-num">ओवी 104</span>
+  <span><span class="deva verse-first">तेंचि द्विजांसीच ब्रह्मसूत्र ।</span></span>
+</a>
+<a class="verse-link" href="ovi-105.html">
+  <span class="verse-num">ओवी 105</span>
+  <span><span class="deva verse-first">पार्था गा स्वाध्यावो ।</span></span>
+</a>
+<a class="verse-link" href="ovi-106.html">
+  <span class="verse-num">ओवी 106</span>
+  <span><span class="deva verse-first">तरी दानें सर्वस्व देणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-107.html">
+  <span class="verse-num">ओवी 107</span>
+  <span><span class="deva verse-first">नाना धूपाचा अग्निप्रवेशु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-108.html">
+  <span class="verse-num">ओवी 108</span>
+  <span><span class="deva verse-first">तैसा स्वरूपाचिया प्रसरालागीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-109.html">
+  <span class="verse-num">ओवी 109</span>
+  <span><span class="deva verse-first">अथवा अनारिसें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-110.html">
+  <span class="verse-num">ओवी 110</span>
+  <span><span class="deva verse-first">तैसें देहजीवाचिये मिळणीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-111.html">
+  <span class="verse-num">ओवी 111</span>
+  <span><span class="deva verse-first">पाहतां आत्मयाकडे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-112.html">
+  <span class="verse-num">ओवी 112</span>
+  <span><span class="deva verse-first">तैसा आत्मपर्यालोचु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-113.html">
+  <span class="verse-num">ओवी 113</span>
+  <span><span class="deva verse-first">आतां बाळाच्या हितीं स्तन्य ।</span></span>
+</a>
+<a class="verse-link" href="ovi-114.html">
+  <span class="verse-num">ओवी 114</span>
+  <span><span class="deva verse-first">आणि जगाचिया सुखोद्देशें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-115.html">
+  <span class="verse-num">ओवी 115</span>
+  <span><span class="deva verse-first">आतां तीख होऊनि मवाळ ।</span></span>
+</a>
+<a class="verse-link" href="ovi-116.html">
+  <span class="verse-num">ओवी 116</span>
+  <span><span class="deva verse-first">शके दावितांचि रोग फेडूं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-117.html">
+  <span class="verse-num">ओवी 117</span>
+  <span><span class="deva verse-first">तरी मऊपणें बुबुळे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-118.html">
+  <span class="verse-num">ओवी 118</span>
+  <span><span class="deva verse-first">तैसें तोडावया संदेह ।</span></span>
+</a>
+<a class="verse-link" href="ovi-119.html">
+  <span class="verse-num">ओवी 119</span>
+  <span><span class="deva verse-first">ऐकों ठातां कौतुकें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-120.html">
+  <span class="verse-num">ओवी 120</span>
+  <span><span class="deva verse-first">किंबहुना प्रियपणे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-121.html">
+  <span class="verse-num">ओवी 121</span>
+  <span><span class="deva verse-first">एऱ्हवीं गोरी कीर काना गोड ।</span></span>
+</a>
+<a class="verse-link" href="ovi-122.html">
+  <span class="verse-num">ओवी 122</span>
+  <span><span class="deva verse-first">कानीं लागतां महूर ।</span></span>
+</a>
+<a class="verse-link" href="ovi-123.html">
+  <span class="verse-num">ओवी 123</span>
+  <span><span class="deva verse-first">परी अहितीं कोपोनि सोप ।</span></span>
+</a>
+<a class="verse-link" href="ovi-124.html">
+  <span class="verse-num">ओवी 124</span>
+  <span><span class="deva verse-first">तैसें श्रवणसुख चतुर ।</span></span>
+</a>
+<a class="verse-link" href="ovi-125.html">
+  <span class="verse-num">ओवी 125</span>
+  <span><span class="deva verse-first">आतां घालितांही पाणी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-126.html">
+  <span class="verse-num">ओवी 126</span>
+  <span><span class="deva verse-first">त्वचा पायें शिरीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-127.html">
+  <span class="verse-num">ओवी 127</span>
+  <span><span class="deva verse-first">नाना रंभेचेनिही रूपें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-128.html">
+  <span class="verse-num">ओवी 128</span>
+  <span><span class="deva verse-first">तेवींचि कुमारु क्रोधें भरे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-129.html">
+  <span class="verse-num">ओवी 129</span>
+  <span><span class="deva verse-first">परी धातयाही पायां पडतां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-130.html">
+  <span class="verse-num">ओवी 130</span>
+  <span><span class="deva verse-first">अक्रोधत्व ऐसें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-131.html">
+  <span class="verse-num">ओवी 131</span>
+  <span><span class="deva verse-first">आतां मृत्तिकात्यागें घटु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-132.html">
+  <span class="verse-num">ओवी 132</span>
+  <span><span class="deva verse-first">कां त्यजुनि भिंतिमात्र ।</span></span>
+</a>
+<a class="verse-link" href="ovi-133.html">
+  <span class="verse-num">ओवी 133</span>
+  <span><span class="deva verse-first">नाना जळत्यागें तरंग ।</span></span>
+</a>
+<a class="verse-link" href="ovi-134.html">
+  <span class="verse-num">ओवी 134</span>
+  <span><span class="deva verse-first">तेवीं बुद्धिमंतीं देहीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-135.html">
+  <span class="verse-num">ओवी 135</span>
+  <span><span class="deva verse-first">तया नांव त्यागु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-136.html">
+  <span class="verse-num">ओवी 136</span>
+  <span><span class="deva verse-first">आतां शांतीचें लिंग ।</span></span>
+</a>
+<a class="verse-link" href="ovi-137.html">
+  <span class="verse-num">ओवी 137</span>
+  <span><span class="deva verse-first">तरी गिळोनि ज्ञेयातें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-138.html">
+  <span class="verse-num">ओवी 138</span>
+  <span><span class="deva verse-first">जैसा प्रळयांबूचा उभडु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-139.html">
+  <span class="verse-num">ओवी 139</span>
+  <span><span class="deva verse-first">मग उगम ओघ सिंधु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-140.html">
+  <span class="verse-num">ओवी 140</span>
+  <span><span class="deva verse-first">तैसी ज्ञेया देतां मिठी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-141.html">
+  <span class="verse-num">ओवी 141</span>
+  <span><span class="deva verse-first">आतां कदर्थवीत व्याधी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-142.html">
+  <span class="verse-num">ओवी 142</span>
+  <span><span class="deva verse-first">का चिखलीं रुतली गाये ।</span></span>
+</a>
+<a class="verse-link" href="ovi-143.html">
+  <span class="verse-num">ओवी 143</span>
+  <span><span class="deva verse-first">नाना बुडतयातें सकरुणु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-144.html">
+  <span class="verse-num">ओवी 144</span>
+  <span><span class="deva verse-first">कीं माय वनीं पापियें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-145.html">
+  <span class="verse-num">ओवी 145</span>
+  <span><span class="deva verse-first">तैसे अज्ञानप्रमादादिकीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-146.html">
+  <span class="verse-num">ओवी 146</span>
+  <span><span class="deva verse-first">तयां आंगीक आपुलें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-147.html">
+  <span class="verse-num">ओवी 147</span>
+  <span><span class="deva verse-first">अगा पुढिलाचा दोखु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-148.html">
+  <span class="verse-num">ओवी 148</span>
+  <span><span class="deva verse-first">जैसा पुजूनि देवो पाहिजे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-149.html">
+  <span class="verse-num">ओवी 149</span>
+  <span><span class="deva verse-first">तैसें आपुलेनि गुणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-150.html">
+  <span class="verse-num">ओवी 150</span>
+  <span><span class="deva verse-first">वांचूनि न विंधिजें वर्मीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-151.html">
+  <span class="verse-num">ओवी 151</span>
+  <span><span class="deva verse-first">वरी कोणे एकें उपायें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-152.html">
+  <span class="verse-num">ओवी 152</span>
+  <span><span class="deva verse-first">पैं उत्तमाचियासाठीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-153.html">
+  <span class="verse-num">ओवी 153</span>
+  <span><span class="deva verse-first">अगा अपैशून्याचें लक्षण ।</span></span>
+</a>
+<a class="verse-link" href="ovi-154.html">
+  <span class="verse-num">ओवी 154</span>
+  <span><span class="deva verse-first">आतां दया ते ऐसी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-155.html">
+  <span class="verse-num">ओवी 155</span>
+  <span><span class="deva verse-first">तैसें दुःखिताचें शिणणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-156.html">
+  <span class="verse-num">ओवी 156</span>
+  <span><span class="deva verse-first">पैं जगीं जीवनासारिखें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-157.html">
+  <span class="verse-num">ओवी 157</span>
+  <span><span class="deva verse-first">तैसें पुढिलाचेनि तापें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-158.html">
+  <span class="verse-num">ओवी 158</span>
+  <span><span class="deva verse-first">निम्न भरलियाविणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-159.html">
+  <span class="verse-num">ओवी 159</span>
+  <span><span class="deva verse-first">पैं पायीं कांटा नेहटे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-160.html">
+  <span class="verse-num">ओवी 160</span>
+  <span><span class="deva verse-first">कां पावो शीतळता लाहे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-161.html">
+  <span class="verse-num">ओवी 161</span>
+  <span><span class="deva verse-first">किंबहुना तृषितालागीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-162.html">
+  <span class="verse-num">ओवी 162</span>
+  <span><span class="deva verse-first">तो पुरुषु वीरराया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-163.html">
+  <span class="verse-num">ओवी 163</span>
+  <span><span class="deva verse-first">आतां सूर्यासि जीवें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-164.html">
+  <span class="verse-num">ओवी 164</span>
+  <span><span class="deva verse-first">कां वसंताचिया वाहाणीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-165.html">
+  <span class="verse-num">ओवी 165</span>
+  <span><span class="deva verse-first">हें असो महासिद्धीसी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-166.html">
+  <span class="verse-num">ओवी 166</span>
+  <span><span class="deva verse-first">तैसे ऐहिकींचे कां स्वर्गींचे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-167.html">
+  <span class="verse-num">ओवी 167</span>
+  <span><span class="deva verse-first">बहुवें काय कौतुकीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-168.html">
+  <span class="verse-num">ओवी 168</span>
+  <span><span class="deva verse-first">आतां माशियां जैसें मोहळ ।</span></span>
+</a>
+<a class="verse-link" href="ovi-169.html">
+  <span class="verse-num">ओवी 169</span>
+  <span><span class="deva verse-first">नातरी बाळकोद्देशें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-170.html">
+  <span class="verse-num">ओवी 170</span>
+  <span><span class="deva verse-first">डोळ्यां प्रियाची भेटी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-171.html">
+  <span class="verse-num">ओवी 171</span>
+  <span><span class="deva verse-first">स्पर्शें अतिमृदु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-172.html">
+  <span class="verse-num">ओवी 172</span>
+  <span><span class="deva verse-first">तो आवडे तेवढा घेतां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-173.html">
+  <span class="verse-num">ओवी 173</span>
+  <span><span class="deva verse-first">परी महाभूतें पोटीं वाहे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-174.html">
+  <span class="verse-num">ओवी 174</span>
+  <span><span class="deva verse-first">काय सांगों ऐसें जिणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-175.html">
+  <span class="verse-num">ओवी 175</span>
+  <span><span class="deva verse-first">आतां पराजयें राजा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-176.html">
+  <span class="verse-num">ओवी 176</span>
+  <span><span class="deva verse-first">नाना चांडाळ मंदिराशीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-177.html">
+  <span class="verse-num">ओवी 177</span>
+  <span><span class="deva verse-first">क्षत्रिया रणीं पळोनि जाणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-178.html">
+  <span class="verse-num">ओवी 178</span>
+  <span><span class="deva verse-first">रूपसा उदयलें कुष्ट ।</span></span>
+</a>
+<a class="verse-link" href="ovi-179.html">
+  <span class="verse-num">ओवी 179</span>
+  <span><span class="deva verse-first">तैसें औटहातपणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-180.html">
+  <span class="verse-num">ओवी 180</span>
+  <span><span class="deva verse-first">तियें गर्भमेदमुसें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-181.html">
+  <span class="verse-num">ओवी 181</span>
+  <span><span class="deva verse-first">हें बहु असो देहपणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-182.html">
+  <span class="verse-num">ओवी 182</span>
+  <span><span class="deva verse-first">ऐसैसिया अवकळा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-183.html">
+  <span class="verse-num">ओवी 183</span>
+  <span><span class="deva verse-first">आतां सूत्रतंतु तुटलिया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-184.html">
+  <span class="verse-num">ओवी 184</span>
+  <span><span class="deva verse-first">कीं मावळलिया दिनकरु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-185.html">
+  <span class="verse-num">ओवी 185</span>
+  <span><span class="deva verse-first">एवं मनपवननियमें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-186.html">
+  <span class="verse-num">ओवी 186</span>
+  <span><span class="deva verse-first">आतां ईश्वरप्राप्तीलागीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-187.html">
+  <span class="verse-num">ओवी 187</span>
+  <span><span class="deva verse-first">वोखटें मरणा{ऐ}सें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-188.html">
+  <span class="verse-num">ओवी 188</span>
+  <span><span class="deva verse-first">तैसें आत्मनाथाचिया आधी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-189.html">
+  <span class="verse-num">ओवी 189</span>
+  <span><span class="deva verse-first">न ठाके निषेधु आड ।</span></span>
+</a>
+<a class="verse-link" href="ovi-190.html">
+  <span class="verse-num">ओवी 190</span>
+  <span><span class="deva verse-first">ऐसें ईश्वराकडे निज ।</span></span>
+</a>
+<a class="verse-link" href="ovi-191.html">
+  <span class="verse-num">ओवी 191</span>
+  <span><span class="deva verse-first">आतां सर्वही साहातिया गरिमा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-192.html">
+  <span class="verse-num">ओवी 192</span>
+  <span><span class="deva verse-first">आणि मातलिया इंद्रियांचे वेग ।</span></span>
+</a>
+<a class="verse-link" href="ovi-193.html">
+  <span class="verse-num">ओवी 193</span>
+  <span><span class="deva verse-first">यया आघवियांचाचि थोरु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-194.html">
+  <span class="verse-num">ओवी 194</span>
+  <span><span class="deva verse-first">आकाशीं धूमाची रेखा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-195.html">
+  <span class="verse-num">ओवी 195</span>
+  <span><span class="deva verse-first">तैसें अधिभूताधिदैवां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-196.html">
+  <span class="verse-num">ओवी 196</span>
+  <span><span class="deva verse-first">ऐसें चित्तक्षोभाच्या अवसरीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-197.html">
+  <span class="verse-num">ओवी 197</span>
+  <span><span class="deva verse-first">आतां निर्वाळूनि कनकें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-198.html">
+  <span class="verse-num">ओवी 198</span>
+  <span><span class="deva verse-first">जे आंगीं निष्काम आचारु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-199.html">
+  <span class="verse-num">ओवी 199</span>
+  <span><span class="deva verse-first">कां फेडित पाप ताप ।</span></span>
+</a>
+<a class="verse-link" href="ovi-200.html">
+  <span class="verse-num">ओवी 200</span>
+  <span><span class="deva verse-first">कां जगाचें आंध्य फेडितु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-201.html">
+  <span class="verse-num">ओवी 201</span>
+  <span><span class="deva verse-first">तैसीं बांधिलीं सोडिता ।</span></span>
+</a>
+<a class="verse-link" href="ovi-202.html">
+  <span class="verse-num">ओवी 202</span>
+  <span><span class="deva verse-first">किंबहुना दिवसराती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-203.html">
+  <span class="verse-num">ओवी 203</span>
+  <span><span class="deva verse-first">वांचूनि आपुलिया काजालागीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-204.html">
+  <span class="verse-num">ओवी 204</span>
+  <span><span class="deva verse-first">पैं अद्रोहत्व ऐशिया गोष्टी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-205.html">
+  <span class="verse-num">ओवी 205</span>
+  <span><span class="deva verse-first">आणि गंगा शंभूचा माथां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-206.html">
+  <span class="verse-num">ओवी 206</span>
+  <span><span class="deva verse-first">तें हें पुढत पुढती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-207.html">
+  <span class="verse-num">ओवी 207</span>
+  <span><span class="deva verse-first">एवं इहीं सव्विसें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-208.html">
+  <span class="verse-num">ओवी 208</span>
+  <span><span class="deva verse-first">नाना हे संपत्ति दैवी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-209.html">
+  <span class="verse-num">ओवी 209</span>
+  <span><span class="deva verse-first">कीं गणकुसुमांची माळा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-210.html">
+  <span class="verse-num">ओवी 210</span>
+  <span><span class="deva verse-first">कीं सव्विसें गुणज्योती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-211.html">
+  <span class="verse-num">ओवी 211</span>
+  <span><span class="deva verse-first">उगळितें निर्मळें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-212.html">
+  <span class="verse-num">ओवी 212</span>
+  <span><span class="deva verse-first">काय बहु वानूं ऐसी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-213.html">
+  <span class="verse-num">ओवी 213</span>
+  <span><span class="deva verse-first">आतां दुःखाची आंतुवट वेली ।</span></span>
+</a>
+<a class="verse-link" href="ovi-214.html">
+  <span class="verse-num">ओवी 214</span>
+  <span><span class="deva verse-first">पैं त्याज्य त्यजावयालागीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-215.html">
+  <span class="verse-num">ओवी 215</span>
+  <span><span class="deva verse-first">तरी नरकव्यथा थोरी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-216.html">
+  <span class="verse-num">ओवी 216</span>
+  <span><span class="deva verse-first">नाना विषवर्गु एकवटु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-217.html">
+  <span class="verse-num">ओवी 217</span>
+  <span><span class="deva verse-first">तरी तयाचि असुरां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-218.html">
+  <span class="verse-num">ओवी 218</span>
+  <span><span class="deva verse-first">जैसी आपुली जननी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-219.html">
+  <span class="verse-num">ओवी 219</span>
+  <span><span class="deva verse-first">कां विद्या गुरूपदिष्टा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-220.html">
+  <span class="verse-num">ओवी 220</span>
+  <span><span class="deva verse-first">पैं आंगें बुडतां महापूरीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-221.html">
+  <span class="verse-num">ओवी 221</span>
+  <span><span class="deva verse-first">कारण जें जीविता ।</span></span>
+</a>
+<a class="verse-link" href="ovi-222.html">
+  <span class="verse-num">ओवी 222</span>
+  <span><span class="deva verse-first">तैसा दृष्टादृष्टाचा सखा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-223.html">
+  <span class="verse-num">ओवी 223</span>
+  <span><span class="deva verse-first">म्हणौनि वाचेचा चौबारा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-224.html">
+  <span class="verse-num">ओवी 224</span>
+  <span><span class="deva verse-first">आतां मूर्खाचिये जिभे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-225.html">
+  <span class="verse-num">ओवी 225</span>
+  <span><span class="deva verse-first">कां मादुरी लोकांचा घोडा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-226.html">
+  <span class="verse-num">ओवी 226</span>
+  <span><span class="deva verse-first">तृणाचेनि इंधनें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-227.html">
+  <span class="verse-num">ओवी 227</span>
+  <span><span class="deva verse-first">तैसा माजे स्त्रिया धनें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-228.html">
+  <span class="verse-num">ओवी 228</span>
+  <span><span class="deva verse-first">अभ्रच्छायेचिया जोडी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-229.html">
+  <span class="verse-num">ओवी 229</span>
+  <span><span class="deva verse-first">किंबहुना ऐसैसें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-230.html">
+  <span class="verse-num">ओवी 230</span>
+  <span><span class="deva verse-first">आणि जगा वेदीं विश्वासु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-231.html">
+  <span class="verse-num">ओवी 231</span>
+  <span><span class="deva verse-first">जगस्पृहे आस्पद ।</span></span>
+</a>
+<a class="verse-link" href="ovi-232.html">
+  <span class="verse-num">ओवी 232</span>
+  <span><span class="deva verse-first">म्हणौनि जग उत्साहें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-233.html">
+  <span class="verse-num">ओवी 233</span>
+  <span><span class="deva verse-first">म्हणे ईश्वरातें खायें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-234.html">
+  <span class="verse-num">ओवी 234</span>
+  <span><span class="deva verse-first">पतंगा नावडे ज्योती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-235.html">
+  <span class="verse-num">ओवी 235</span>
+  <span><span class="deva verse-first">तैसा अभिमानाचेनि मोहें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-236.html">
+  <span class="verse-num">ओवी 236</span>
+  <span><span class="deva verse-first">ऐसा मान्यतेचा पुष्टगंडु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-237.html">
+  <span class="verse-num">ओवी 237</span>
+  <span><span class="deva verse-first">आणि पुढिलांचें सुख ।</span></span>
+</a>
+<a class="verse-link" href="ovi-238.html">
+  <span class="verse-num">ओवी 238</span>
+  <span><span class="deva verse-first">शीतळाचिये भेटी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-239.html">
+  <span class="verse-num">ओवी 239</span>
+  <span><span class="deva verse-first">विश्वाचें आयुष्य जेणें उजळे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-240.html">
+  <span class="verse-num">ओवी 240</span>
+  <span><span class="deva verse-first">जगाची सुखपहांट ।</span></span>
+</a>
+<a class="verse-link" href="ovi-241.html">
+  <span class="verse-num">ओवी 241</span>
+  <span><span class="deva verse-first">अगाधें समुद्रजळें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-242.html">
+  <span class="verse-num">ओवी 242</span>
+  <span><span class="deva verse-first">तैसा विद्याविनोदविभवें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-243.html">
+  <span class="verse-num">ओवी 243</span>
+  <span><span class="deva verse-first">आणि मन सर्पाची कुटी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-244.html">
+  <span class="verse-num">ओवी 244</span>
+  <span><span class="deva verse-first">येर जें क्रियाजात ।</span></span>
+</a>
+<a class="verse-link" href="ovi-245.html">
+  <span class="verse-num">ओवी 245</span>
+  <span><span class="deva verse-first">तो मनुष्यांत अधमु जाण ।</span></span>
+</a>
+<a class="verse-link" href="ovi-246.html">
+  <span class="verse-num">ओवी 246</span>
+  <span><span class="deva verse-first">तरी शीतोष्णस्पर्शा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-247.html">
+  <span class="verse-num">ओवी 247</span>
+  <span><span class="deva verse-first">आगी उठिला आरोगणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-248.html">
+  <span class="verse-num">ओवी 248</span>
+  <span><span class="deva verse-first">नातरी नानारसीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-249.html">
+  <span class="verse-num">ओवी 249</span>
+  <span><span class="deva verse-first">कां वारा जैसा पारखी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-250.html">
+  <span class="verse-num">ओवी 250</span>
+  <span><span class="deva verse-first">हें चोख हें मैळ ।</span></span>
+</a>
+<a class="verse-link" href="ovi-251.html">
+  <span class="verse-num">ओवी 251</span>
+  <span><span class="deva verse-first">तैसें पापपुण्याचें खिचटें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-252.html">
+  <span class="verse-num">ओवी 252</span>
+  <span><span class="deva verse-first">तिये नाम अज्ञान ।</span></span>
+</a>
+<a class="verse-link" href="ovi-253.html">
+  <span class="verse-num">ओवी 253</span>
+  <span><span class="deva verse-first">इहींच साही दोषांगीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-254.html">
+  <span class="verse-num">ओवी 254</span>
+  <span><span class="deva verse-first">कां तिघा वन्हींच्या पांती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-255.html">
+  <span class="verse-num">ओवी 255</span>
+  <span><span class="deva verse-first">धातयाही गेलिया शरण ।</span></span>
+</a>
+<a class="verse-link" href="ovi-256.html">
+  <span class="verse-num">ओवी 256</span>
+  <span><span class="deva verse-first">इहीं साही दोषीं संपूर्णीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-257.html">
+  <span class="verse-num">ओवी 257</span>
+  <span><span class="deva verse-first">परी क्रूरग्रहांची जैसी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-258.html">
+  <span class="verse-num">ओवी 258</span>
+  <span><span class="deva verse-first">मरणाराचें आंग ।</span></span>
+</a>
+<a class="verse-link" href="ovi-259.html">
+  <span class="verse-num">ओवी 259</span>
+  <span><span class="deva verse-first">विश्वासला आतुडवीजे चोरा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-260.html">
+  <span class="verse-num">ओवी 260</span>
+  <span><span class="deva verse-first">कां आयुष्य जातिये वेळे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-261.html">
+  <span class="verse-num">ओवी 261</span>
+  <span><span class="deva verse-first">मोक्षमार्गाकडे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-262.html">
+  <span class="verse-num">ओवी 262</span>
+  <span><span class="deva verse-first">अधमां योनींच्या पाउटीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-263.html">
+  <span class="verse-num">ओवी 263</span>
+  <span><span class="deva verse-first">हें असो तयाच्या ठायीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-264.html">
+  <span class="verse-num">ओवी 264</span>
+  <span><span class="deva verse-first">ऐसिया या दोनी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-265.html">
+  <span class="verse-num">ओवी 265</span>
+  <span><span class="deva verse-first">इया दोन्हींमाजीं पहिली ।</span></span>
+</a>
+<a class="verse-link" href="ovi-266.html">
+  <span class="verse-num">ओवी 266</span>
+  <span><span class="deva verse-first">येरी जे दुसरी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-267.html">
+  <span class="verse-num">ओवी 267</span>
+  <span><span class="deva verse-first">परी हें आइकोनि झणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-268.html">
+  <span class="verse-num">ओवी 268</span>
+  <span><span class="deva verse-first">हे आसुरी संपत्ति तया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-269.html">
+  <span class="verse-num">ओवी 269</span>
+  <span><span class="deva verse-first">तूं तंव पांडवा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-270.html">
+  <span class="verse-num">ओवी 270</span>
+  <span><span class="deva verse-first">म्हणौनि पार्था तूं या ।</span></span>
+</a>
+<a class="verse-link" href="ovi-271.html">
+  <span class="verse-num">ओवी 271</span>
+  <span><span class="deva verse-first">आणि दैवां आसुरां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-272.html">
+  <span class="verse-num">ओवी 272</span>
+  <span><span class="deva verse-first">जैसें रात्रीच्या अवसरीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-273.html">
+  <span class="verse-num">ओवी 273</span>
+  <span><span class="deva verse-first">तैसिया आपुलालिया राहाटीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-274.html">
+  <span class="verse-num">ओवी 274</span>
+  <span><span class="deva verse-first">तेवींचि विस्तारूनि दैवी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-275.html">
+  <span class="verse-num">ओवी 275</span>
+  <span><span class="deva verse-first">आतां आसुरी जे सृष्टी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-276.html">
+  <span class="verse-num">ओवी 276</span>
+  <span><span class="deva verse-first">तरी वाद्येंवीण नादु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-277.html">
+  <span class="verse-num">ओवी 277</span>
+  <span><span class="deva verse-first">तैसी प्रकृति हे आसुर ।</span></span>
+</a>
+<a class="verse-link" href="ovi-278.html">
+  <span class="verse-num">ओवी 278</span>
+  <span><span class="deva verse-first">मग आविष्कारला लांकुडें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-279.html">
+  <span class="verse-num">ओवी 279</span>
+  <span><span class="deva verse-first">ते वेळीं जे वाढी ऊंसा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-280.html">
+  <span class="verse-num">ओवी 280</span>
+  <span><span class="deva verse-first">आतां तयाचि प्राणियां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-281.html">
+  <span class="verse-num">ओवी 281</span>
+  <span><span class="deva verse-first">तरी पुण्यालागीं प्रवृत्ती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-282.html">
+  <span class="verse-num">ओवी 282</span>
+  <span><span class="deva verse-first">निगणेया आणि प्रवेशा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-283.html">
+  <span class="verse-num">ओवी 283</span>
+  <span><span class="deva verse-first">कां दिधलें मागुती येईल ।</span></span>
+</a>
+<a class="verse-link" href="ovi-284.html">
+  <span class="verse-num">ओवी 284</span>
+  <span><span class="deva verse-first">तैसिया प्रवृत्ति निवृत्ति दोनी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-285.html">
+  <span class="verse-num">ओवी 285</span>
+  <span><span class="deva verse-first">काळिमा सांडील कोळसा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-286.html">
+  <span class="verse-num">ओवी 286</span>
+  <span><span class="deva verse-first">परी आसुरां प्राणियां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-287.html">
+  <span class="verse-num">ओवी 287</span>
+  <span><span class="deva verse-first">वाढविती विधीची आस ।</span></span>
+</a>
+<a class="verse-link" href="ovi-288.html">
+  <span class="verse-num">ओवी 288</span>
+  <span><span class="deva verse-first">जैसें चरणें शेळियेचें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-289.html">
+  <span class="verse-num">ओवी 289</span>
+  <span><span class="deva verse-first">तैसें पुढां सूनि स्वैर ।</span></span>
+</a>
+<a class="verse-link" href="ovi-290.html">
+  <span class="verse-num">ओवी 290</span>
+  <span><span class="deva verse-first">जरी नांगिया आपुलिया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-291.html">
+  <span class="verse-num">ओवी 291</span>
+  <span><span class="deva verse-first">आपानाचेनि तोंडें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-292.html">
+  <span class="verse-num">ओवी 292</span>
+  <span><span class="deva verse-first">ऐसें ते न करितां कांहीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-293.html">
+  <span class="verse-num">ओवी 293</span>
+  <span><span class="deva verse-first">एऱ्हवीं करेयाच्या ठायीं चांग ।</span></span>
+</a>
+<a class="verse-link" href="ovi-294.html">
+  <span class="verse-num">ओवी 294</span>
+  <span><span class="deva verse-first">उधवणीचें जेवीं तोंड ।</span></span>
+</a>
+<a class="verse-link" href="ovi-295.html">
+  <span class="verse-num">ओवी 295</span>
+  <span><span class="deva verse-first">तरी विश्व हा अनादि ठावो ।</span></span>
+</a>
+<a class="verse-link" href="ovi-296.html">
+  <span class="verse-num">ओवी 296</span>
+  <span><span class="deva verse-first">वेदीं अन्यायीं पडे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-297.html">
+  <span class="verse-num">ओवी 297</span>
+  <span><span class="deva verse-first">ऐसी हे विश्वव्यवस्था ।</span></span>
+</a>
+<a class="verse-link" href="ovi-298.html">
+  <span class="verse-num">ओवी 298</span>
+  <span><span class="deva verse-first">यज्ञमूढ ठकिले यागीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-299.html">
+  <span class="verse-num">ओवी 299</span>
+  <span><span class="deva verse-first">येथ आपुलेनि बळें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-300.html">
+  <span class="verse-num">ओवी 300</span>
+  <span><span class="deva verse-first">ना अशक्तपणें आंगिकें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-301.html">
+  <span class="verse-num">ओवी 301</span>
+  <span><span class="deva verse-first">प्राण घेपती संपन्नांचे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-302.html">
+  <span class="verse-num">ओवी 302</span>
+  <span><span class="deva verse-first">बळी अबळातें खाय ।</span></span>
+</a>
+<a class="verse-link" href="ovi-303.html">
+  <span class="verse-num">ओवी 303</span>
+  <span><span class="deva verse-first">आणि कुळें शोधूनि दोन्ही ।</span></span>
+</a>
+<a class="verse-link" href="ovi-304.html">
+  <span class="verse-num">ओवी 304</span>
+  <span><span class="deva verse-first">तरी पशुपक्षादि जाती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-305.html">
+  <span class="verse-num">ओवी 305</span>
+  <span><span class="deva verse-first">चोरियेचें धन आलें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-306.html">
+  <span class="verse-num">ओवी 306</span>
+  <span><span class="deva verse-first">म्हणौनि देवो गोसांवी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-307.html">
+  <span class="verse-num">ओवी 307</span>
+  <span><span class="deva verse-first">परी परत्र ना देवो ।</span></span>
+</a>
+<a class="verse-link" href="ovi-308.html">
+  <span class="verse-num">ओवी 308</span>
+  <span><span class="deva verse-first">येथ उर्वशिया इंद्र सुखी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-309.html">
+  <span class="verse-num">ओवी 309</span>
+  <span><span class="deva verse-first">म्हणौनि नरक स्वर्गु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-310.html">
+  <span class="verse-num">ओवी 310</span>
+  <span><span class="deva verse-first">याकारणें कामें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-311.html">
+  <span class="verse-num">ओवी 311</span>
+  <span><span class="deva verse-first">आणि जें जें अभिलाषें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-312.html">
+  <span class="verse-num">ओवी 312</span>
+  <span><span class="deva verse-first">एवं कामावांचूनि कांहीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-313.html">
+  <span class="verse-num">ओवी 313</span>
+  <span><span class="deva verse-first">आतां असो हें किडाळ ।</span></span>
+</a>
+<a class="verse-link" href="ovi-314.html">
+  <span class="verse-num">ओवी 314</span>
+  <span><span class="deva verse-first">आणि ईश्वराचिया खंती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-315.html">
+  <span class="verse-num">ओवी 315</span>
+  <span><span class="deva verse-first">किंबहुना उघड ।</span></span>
+</a>
+<a class="verse-link" href="ovi-316.html">
+  <span class="verse-num">ओवी 316</span>
+  <span><span class="deva verse-first">ते वेळीं स्वर्गालागीं आदरु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-317.html">
+  <span class="verse-num">ओवी 317</span>
+  <span><span class="deva verse-first">मग केवळ ये देहखोडां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-318.html">
+  <span class="verse-num">ओवी 318</span>
+  <span><span class="deva verse-first">जैं आटावें होती जळचर ।</span></span>
+</a>
+<a class="verse-link" href="ovi-319.html">
+  <span class="verse-num">ओवी 319</span>
+  <span><span class="deva verse-first">उदैजणें केतूचें जैसें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-320.html">
+  <span class="verse-num">ओवी 320</span>
+  <span><span class="deva verse-first">विरूढलिया अशुभ ।</span></span>
+</a>
+<a class="verse-link" href="ovi-321.html">
+  <span class="verse-num">ओवी 321</span>
+  <span><span class="deva verse-first">आणि मागांपुढां जाळणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-322.html">
+  <span class="verse-num">ओवी 322</span>
+  <span><span class="deva verse-first">परी तेंचि गा करणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-323.html">
+  <span class="verse-num">ओवी 323</span>
+  <span><span class="deva verse-first">तरी जाळ पाणियें न भरे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-324.html">
+  <span class="verse-num">ओवी 324</span>
+  <span><span class="deva verse-first">तया कामाचा वोलावा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-325.html">
+  <span class="verse-num">ओवी 325</span>
+  <span><span class="deva verse-first">मातलिया कुंजरा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-326.html">
+  <span class="verse-num">ओवी 326</span>
+  <span><span class="deva verse-first">आणि आग्रहा तोचि ठावो ।</span></span>
+</a>
+<a class="verse-link" href="ovi-327.html">
+  <span class="verse-num">ओवी 327</span>
+  <span><span class="deva verse-first">जिहीं परोपतापु घडे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-328.html">
+  <span class="verse-num">ओवी 328</span>
+  <span><span class="deva verse-first">मग आपुलें केलें फोकारिती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-329.html">
+  <span class="verse-num">ओवी 329</span>
+  <span><span class="deva verse-first">ऐसेनि गा आटोपें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-330.html">
+  <span class="verse-num">ओवी 330</span>
+  <span><span class="deva verse-first">याचि एका आयती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-331.html">
+  <span class="verse-num">ओवी 331</span>
+  <span><span class="deva verse-first">पाताळाहूनि निम्न ।</span></span>
+</a>
+<a class="verse-link" href="ovi-332.html">
+  <span class="verse-num">ओवी 332</span>
+  <span><span class="deva verse-first">ते योगपटाची मवणी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-333.html">
+  <span class="verse-num">ओवी 333</span>
+  <span><span class="deva verse-first">तैसी चिंता अपार ।</span></span>
+</a>
+<a class="verse-link" href="ovi-334.html">
+  <span class="verse-num">ओवी 334</span>
+  <span><span class="deva verse-first">स्त्रिया गाइलें आइकावें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-335.html">
+  <span class="verse-num">ओवी 335</span>
+  <span><span class="deva verse-first">कुरवंडी कीजे अमृतें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-336.html">
+  <span class="verse-num">ओवी 336</span>
+  <span><span class="deva verse-first">मग तयाचि स्त्रीभोगालागीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-337.html">
+  <span class="verse-num">ओवी 337</span>
+  <span><span class="deva verse-first">आमिषकवळु थोरी आशा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-338.html">
+  <span class="verse-num">ओवी 338</span>
+  <span><span class="deva verse-first">वांछित तंव न पवती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-339.html">
+  <span class="verse-num">ओवी 339</span>
+  <span><span class="deva verse-first">आणि पसरिला अभिलाषु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-340.html">
+  <span class="verse-num">ओवी 340</span>
+  <span><span class="deva verse-first">दिहा खोलणें रात्रीं जागोवा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-341.html">
+  <span class="verse-num">ओवी 341</span>
+  <span><span class="deva verse-first">तैसें उंचौनि लोटिलें कामें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-342.html">
+  <span class="verse-num">ओवी 342</span>
+  <span><span class="deva verse-first">तेवींचि जीवींचिया हांवा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-343.html">
+  <span class="verse-num">ओवी 343</span>
+  <span><span class="deva verse-first">म्हणौनि भोगावयाजोगा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-344.html">
+  <span class="verse-num">ओवी 344</span>
+  <span><span class="deva verse-first">एकातें साधूनि मारिती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-345.html">
+  <span class="verse-num">ओवी 345</span>
+  <span><span class="deva verse-first">पाशिकें पोतीं वागुरा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-346.html">
+  <span class="verse-num">ओवी 346</span>
+  <span><span class="deva verse-first">ते पोसावया पोट ।</span></span>
+</a>
+<a class="verse-link" href="ovi-347.html">
+  <span class="verse-num">ओवी 347</span>
+  <span><span class="deva verse-first">परप्राणघातें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-348.html">
+  <span class="verse-num">ओवी 348</span>
+  <span><span class="deva verse-first">म्हणे आजि मियां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-349.html">
+  <span class="verse-num">ओवी 349</span>
+  <span><span class="deva verse-first">ऐसा श्लाघों जंव जाये ।</span></span>
+</a>
+<a class="verse-link" href="ovi-350.html">
+  <span class="verse-num">ओवी 350</span>
+  <span><span class="deva verse-first">हें जेतुलें असे जोडिलें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-351.html">
+  <span class="verse-num">ओवी 351</span>
+  <span><span class="deva verse-first">ऐसेनि धना विश्वाचिया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-352.html">
+  <span class="verse-num">ओवी 352</span>
+  <span><span class="deva verse-first">हे मारिले वैरी थोडे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-353.html">
+  <span class="verse-num">ओवी 353</span>
+  <span><span class="deva verse-first">मग माझी होतील कामारीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-354.html">
+  <span class="verse-num">ओवी 354</span>
+  <span><span class="deva verse-first">मी भोगभूमीचा रावो ।</span></span>
+</a>
+<a class="verse-link" href="ovi-355.html">
+  <span class="verse-num">ओवी 355</span>
+  <span><span class="deva verse-first">मी मनें वाचा देहें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-356.html">
+  <span class="verse-num">ओवी 356</span>
+  <span><span class="deva verse-first">तंवचि बळिया काळु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-357.html">
+  <span class="verse-num">ओवी 357</span>
+  <span><span class="deva verse-first">कुबेरु आथिला होये ।</span></span>
+</a>
+<a class="verse-link" href="ovi-358.html">
+  <span class="verse-num">ओवी 358</span>
+  <span><span class="deva verse-first">माझिया कुळाचा उजाळू ।</span></span>
+</a>
+<a class="verse-link" href="ovi-359.html">
+  <span class="verse-num">ओवी 359</span>
+  <span><span class="deva verse-first">म्हणौनि मिरविती नांवें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-360.html">
+  <span class="verse-num">ओवी 360</span>
+  <span><span class="deva verse-first">आतां लोपला अभिचारु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-361.html">
+  <span class="verse-num">ओवी 361</span>
+  <span><span class="deva verse-first">मातें गाती वानिती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-362.html">
+  <span class="verse-num">ओवी 362</span>
+  <span><span class="deva verse-first">माजिरा अन्नपानीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-363.html">
+  <span class="verse-num">ओवी 363</span>
+  <span><span class="deva verse-first">काय बहु सांगों ऐसें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-364.html">
+  <span class="verse-num">ओवी 364</span>
+  <span><span class="deva verse-first">ज्वराचेनि आटोपें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-365.html">
+  <span class="verse-num">ओवी 365</span>
+  <span><span class="deva verse-first">अज्ञान आतुले धुळी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-366.html">
+  <span class="verse-num">ओवी 366</span>
+  <span><span class="deva verse-first">अनियम आषाढ मेघ ।</span></span>
+</a>
+<a class="verse-link" href="ovi-367.html">
+  <span class="verse-num">ओवी 367</span>
+  <span><span class="deva verse-first">मग पैं कामनाचि तया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-368.html">
+  <span class="verse-num">ओवी 368</span>
+  <span><span class="deva verse-first">कां पाषाणाचिया माथां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-369.html">
+  <span class="verse-num">ओवी 369</span>
+  <span><span class="deva verse-first">तेव्हां चढतिये रजनी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-370.html">
+  <span class="verse-num">ओवी 370</span>
+  <span><span class="deva verse-first">आणि वाढे जंव जंव मोहो ।</span></span>
+</a>
+<a class="verse-link" href="ovi-371.html">
+  <span class="verse-num">ओवी 371</span>
+  <span><span class="deva verse-first">पापें आपलेनि थांवें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-372.html">
+  <span class="verse-num">ओवी 372</span>
+  <span><span class="deva verse-first">म्हणौनि गा सुमती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-373.html">
+  <span class="verse-num">ओवी 373</span>
+  <span><span class="deva verse-first">जेथ असिपत्रतरुवर ।</span></span>
+</a>
+<a class="verse-link" href="ovi-374.html">
+  <span class="verse-num">ओवी 374</span>
+  <span><span class="deva verse-first">जेथ यातनांची श्रेणी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-375.html">
+  <span class="verse-num">ओवी 375</span>
+  <span><span class="deva verse-first">ऐसे नरकाचिये शेले ।</span></span>
+</a>
+<a class="verse-link" href="ovi-376.html">
+  <span class="verse-num">ओवी 376</span>
+  <span><span class="deva verse-first">एऱ्हवीं यागादिक क्रिया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-377.html">
+  <span class="verse-num">ओवी 377</span>
+  <span><span class="deva verse-first">वल्लभाचिया उजरिया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-378.html">
+  <span class="verse-num">ओवी 378</span>
+  <span><span class="deva verse-first">तैसें आपणयां आपण ।</span></span>
+</a>
+<a class="verse-link" href="ovi-379.html">
+  <span class="verse-num">ओवी 379</span>
+  <span><span class="deva verse-first">मग लवों नेणती कैसे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-380.html">
+  <span class="verse-num">ओवी 380</span>
+  <span><span class="deva verse-first">तैसें आपुलिये बरवे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-381.html">
+  <span class="verse-num">ओवी 381</span>
+  <span><span class="deva verse-first">वरी धनाचिया मदिरा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-382.html">
+  <span class="verse-num">ओवी 382</span>
+  <span><span class="deva verse-first">जया आंगीं आयती ऐसी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-383.html">
+  <span class="verse-num">ओवी 383</span>
+  <span><span class="deva verse-first">म्हणौनि कोणे एके वेळे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-384.html">
+  <span class="verse-num">ओवी 384</span>
+  <span><span class="deva verse-first">ना कुंड मंडप वेदी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-385.html">
+  <span class="verse-num">ओवी 385</span>
+  <span><span class="deva verse-first">देवां ब्राह्मणांचेनि नांवें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-386.html">
+  <span class="verse-num">ओवी 386</span>
+  <span><span class="deva verse-first">पैं वासरुवाचा भोकसा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-387.html">
+  <span class="verse-num">ओवी 387</span>
+  <span><span class="deva verse-first">तैसें यागाचेनि नांवें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-388.html">
+  <span class="verse-num">ओवी 388</span>
+  <span><span class="deva verse-first">ऐशा कांहीं आपुलिया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-389.html">
+  <span class="verse-num">ओवी 389</span>
+  <span><span class="deva verse-first">मग पुढां भेरी निशाण ।</span></span>
+</a>
+<a class="verse-link" href="ovi-390.html">
+  <span class="verse-num">ओवी 390</span>
+  <span><span class="deva verse-first">तेव्हां महत्त्वें तेणें अधमा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-391.html">
+  <span class="verse-num">ओवी 391</span>
+  <span><span class="deva verse-first">तैसें मौढ्य घणावे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-392.html">
+  <span class="verse-num">ओवी 392</span>
+  <span><span class="deva verse-first">मग दुजयाची भाष ।</span></span>
+</a>
+<a class="verse-link" href="ovi-393.html">
+  <span class="verse-num">ओवी 393</span>
+  <span><span class="deva verse-first">ऐसा अहंकार बळा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-394.html">
+  <span class="verse-num">ओवी 394</span>
+  <span><span class="deva verse-first">मग वोसंडिलेनि दर्पें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-395.html">
+  <span class="verse-num">ओवी 395</span>
+  <span><span class="deva verse-first">तेथ उन्हाळा आगी खरमरा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-396.html">
+  <span class="verse-num">ओवी 396</span>
+  <span><span class="deva verse-first">तैसा अहंकारु बळा आला ।</span></span>
+</a>
+<a class="verse-link" href="ovi-397.html">
+  <span class="verse-num">ओवी 397</span>
+  <span><span class="deva verse-first">ते आपुलिया सवेशा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-398.html">
+  <span class="verse-num">ओवी 398</span>
+  <span><span class="deva verse-first">पहिलें तंव धनुर्धरा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-399.html">
+  <span class="verse-num">ओवी 399</span>
+  <span><span class="deva verse-first">तेथ जाळिती जियें देहें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-400.html">
+  <span class="verse-num">ओवी 400</span>
+  <span><span class="deva verse-first">आणि अभिचारकीं तिहीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-401.html">
+  <span class="verse-num">ओवी 401</span>
+  <span><span class="deva verse-first">आणि अभिचारावेगळें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-402.html">
+  <span class="verse-num">ओवी 402</span>
+  <span><span class="deva verse-first">सती आणि सत्पुरुख ।</span></span>
+</a>
+<a class="verse-link" href="ovi-403.html">
+  <span class="verse-num">ओवी 403</span>
+  <span><span class="deva verse-first">कां भक्त हन महात्मे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-404.html">
+  <span class="verse-num">ओवी 404</span>
+  <span><span class="deva verse-first">तयां द्वेषाचेनि काळकूटें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-405.html">
+  <span class="verse-num">ओवी 405</span>
+  <span><span class="deva verse-first">ऐसे आघवाचि परी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-406.html">
+  <span class="verse-num">ओवी 406</span>
+  <span><span class="deva verse-first">तरी मनुष्यदेहाचा तागा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-407.html">
+  <span class="verse-num">ओवी 407</span>
+  <span><span class="deva verse-first">जे क्लेशगांवींचा उकरडा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-408.html">
+  <span class="verse-num">ओवी 408</span>
+  <span><span class="deva verse-first">मग आहाराचेनि नांवें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-409.html">
+  <span class="verse-num">ओवी 409</span>
+  <span><span class="deva verse-first">तेथ क्षुधादुःखें बहुतें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-410.html">
+  <span class="verse-num">ओवी 410</span>
+  <span><span class="deva verse-first">कां आपुला गरळजाळीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-411.html">
+  <span class="verse-num">ओवी 411</span>
+  <span><span class="deva verse-first">परी घेतला श्वासु घापे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-412.html">
+  <span class="verse-num">ओवी 412</span>
+  <span><span class="deva verse-first">ऐसेनि कल्पांचिया कोडी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-413.html">
+  <span class="verse-num">ओवी 413</span>
+  <span><span class="deva verse-first">तरी तयांसी जेथ जाणें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-414.html">
+  <span class="verse-num">ओवी 414</span>
+  <span><span class="deva verse-first">हा ठायवरी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-415.html">
+  <span class="verse-num">ओवी 415</span>
+  <span><span class="deva verse-first">पाठीं व्याघ्रादि तामसा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-416.html">
+  <span class="verse-num">ओवी 416</span>
+  <span><span class="deva verse-first">तोही मी वोल्हावा हिरें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-417.html">
+  <span class="verse-num">ओवी 417</span>
+  <span><span class="deva verse-first">जयांची पापा चिळसी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-418.html">
+  <span class="verse-num">ओवी 418</span>
+  <span><span class="deva verse-first">मळु जेणें मैळे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-419.html">
+  <span class="verse-num">ओवी 419</span>
+  <span><span class="deva verse-first">पापा जयाचा कंटाळा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-420.html">
+  <span class="verse-num">ओवी 420</span>
+  <span><span class="deva verse-first">ऐसें विश्वाचेया वोखटेया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-421.html">
+  <span class="verse-num">ओवी 421</span>
+  <span><span class="deva verse-first">अहा सांगतां वाचा रडे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-422.html">
+  <span class="verse-num">ओवी 422</span>
+  <span><span class="deva verse-first">कायिसया ते आसुर ।</span></span>
+</a>
+<a class="verse-link" href="ovi-423.html">
+  <span class="verse-num">ओवी 423</span>
+  <span><span class="deva verse-first">म्हणौनि तुवां धनुर्धरा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-424.html">
+  <span class="verse-num">ओवी 424</span>
+  <span><span class="deva verse-first">आणि दंभादि दोष साही ।</span></span>
+</a>
+<a class="verse-link" href="ovi-425.html">
+  <span class="verse-num">ओवी 425</span>
+  <span><span class="deva verse-first">परी काम क्रोध लोभ ।</span></span>
+</a>
+<a class="verse-link" href="ovi-426.html">
+  <span class="verse-num">ओवी 426</span>
+  <span><span class="deva verse-first">सर्व दुःखां आपुलिया ।</span></span>
+</a>
+<a class="verse-link" href="ovi-427.html">
+  <span class="verse-num">ओवी 427</span>
+  <span><span class="deva verse-first">कां पापियां नरकभोगीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-428.html">
+  <span class="verse-num">ओवी 428</span>
+  <span><span class="deva verse-first">ते रौरव गा तंवचिवरी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-429.html">
+  <span class="verse-num">ओवी 429</span>
+  <span><span class="deva verse-first">अपाय तिहीं आसलग ।</span></span>
+</a>
+<a class="verse-link" href="ovi-430.html">
+  <span class="verse-num">ओवी 430</span>
+  <span><span class="deva verse-first">काय बहु बोलों सुभटा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-431.html">
+  <span class="verse-num">ओवी 431</span>
+  <span><span class="deva verse-first">या कामक्रोधलोभांमाजीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-432.html">
+  <span class="verse-num">ओवी 432</span>
+  <span><span class="deva verse-first">म्हणौनि पुढत पुढतीं किरीटी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-433.html">
+  <span class="verse-num">ओवी 433</span>
+  <span><span class="deva verse-first">धर्मादिकां चौंही आंतु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-434.html">
+  <span class="verse-num">ओवी 434</span>
+  <span><span class="deva verse-first">हे तिन्ही जीवीं जंव जागती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-435.html">
+  <span class="verse-num">ओवी 435</span>
+  <span><span class="deva verse-first">जया आपणपें पढिये ।</span></span>
+</a>
+<a class="verse-link" href="ovi-436.html">
+  <span class="verse-num">ओवी 436</span>
+  <span><span class="deva verse-first">पोटीं बांधोनि पाषाण ।</span></span>
+</a>
+<a class="verse-link" href="ovi-437.html">
+  <span class="verse-num">ओवी 437</span>
+  <span><span class="deva verse-first">इहीं कामक्रोधलोभेंसी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-438.html">
+  <span class="verse-num">ओवी 438</span>
+  <span><span class="deva verse-first">जैं कहीं अवचटें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-439.html">
+  <span class="verse-num">ओवी 439</span>
+  <span><span class="deva verse-first">त्रिदोषीं सांडिलें शरीर ।</span></span>
+</a>
+<a class="verse-link" href="ovi-440.html">
+  <span class="verse-num">ओवी 440</span>
+  <span><span class="deva verse-first">तैसा कामादिकीं तिघीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-441.html">
+  <span class="verse-num">ओवी 441</span>
+  <span><span class="deva verse-first">मग सत्संगें प्रबळें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-442.html">
+  <span class="verse-num">ओवी 442</span>
+  <span><span class="deva verse-first">ते वेळीं आत्मानंदें आघवें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-443.html">
+  <span class="verse-num">ओवी 443</span>
+  <span><span class="deva verse-first">तेथ प्रियाची परमसीमा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-444.html">
+  <span class="verse-num">ओवी 444</span>
+  <span><span class="deva verse-first">ऐसा जो कामक्रोधलोभां ।</span></span>
+</a>
+<a class="verse-link" href="ovi-445.html">
+  <span class="verse-num">ओवी 445</span>
+  <span><span class="deva verse-first">ना हें नावडोनि कांहीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-446.html">
+  <span class="verse-num">ओवी 446</span>
+  <span><span class="deva verse-first">जो जगीं समान सकृपु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-447.html">
+  <span class="verse-num">ओवी 447</span>
+  <span><span class="deva verse-first">न धरीचि विधीची भीड ।</span></span>
+</a>
+<a class="verse-link" href="ovi-448.html">
+  <span class="verse-num">ओवी 448</span>
+  <span><span class="deva verse-first">कामक्रोधलोभांची कास ।</span></span>
+</a>
+<a class="verse-link" href="ovi-449.html">
+  <span class="verse-num">ओवी 449</span>
+  <span><span class="deva verse-first">तो सुटकेचिया वाहिणीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-450.html">
+  <span class="verse-num">ओवी 450</span>
+  <span><span class="deva verse-first">आणि परत्र तंव जाये ।</span></span>
+</a>
+<a class="verse-link" href="ovi-451.html">
+  <span class="verse-num">ओवी 451</span>
+  <span><span class="deva verse-first">तरी माशालागीं भुलला ।</span></span>
+</a>
+<a class="verse-link" href="ovi-452.html">
+  <span class="verse-num">ओवी 452</span>
+  <span><span class="deva verse-first">तैसें विषयांचेनि कोडें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-453.html">
+  <span class="verse-num">ओवी 453</span>
+  <span><span class="deva verse-first">एवं परत्र ना स्वर्गु ।</span></span>
+</a>
+<a class="verse-link" href="ovi-454.html">
+  <span class="verse-num">ओवी 454</span>
+  <span><span class="deva verse-first">म्हणौनि कामाचेनि बळें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-455.html">
+  <span class="verse-num">ओवी 455</span>
+  <span><span class="deva verse-first">याकारणें पैं बापा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-456.html">
+  <span class="verse-num">ओवी 456</span>
+  <span><span class="deva verse-first">पतीचिया मता ।</span></span>
+</a>
+<a class="verse-link" href="ovi-457.html">
+  <span class="verse-num">ओवी 457</span>
+  <span><span class="deva verse-first">नातरी श्रीगुरुवचना ।</span></span>
+</a>
+<a class="verse-link" href="ovi-458.html">
+  <span class="verse-num">ओवी 458</span>
+  <span><span class="deva verse-first">हें असो आपुला ठेवा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-459.html">
+  <span class="verse-num">ओवी 459</span>
+  <span><span class="deva verse-first">तैसा अशेषांही पुरुषार्था ।</span></span>
+</a>
+<a class="verse-link" href="ovi-460.html">
+  <span class="verse-num">ओवी 460</span>
+  <span><span class="deva verse-first">शास्त्र म्हणेल जें सांडावें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-461.html">
+  <span class="verse-num">ओवी 461</span>
+  <span><span class="deva verse-first">ऐसिया वेदैकनिष्ठा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-462.html">
+  <span class="verse-num">ओवी 462</span>
+  <span><span class="deva verse-first">पैं अहितापासूनि काढिती ।</span></span>
+</a>
+<a class="verse-link" href="ovi-463.html">
+  <span class="verse-num">ओवी 463</span>
+  <span><span class="deva verse-first">म्हणौनि ब्रह्मेंशीं मेळवी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-464.html">
+  <span class="verse-num">ओवी 464</span>
+  <span><span class="deva verse-first">जे आजि अर्जुना तूं येथें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-465.html">
+  <span class="verse-num">ओवी 465</span>
+  <span><span class="deva verse-first">आणि धर्मानुज हें ऐसें ।</span></span>
+</a>
+<a class="verse-link" href="ovi-466.html">
+  <span class="verse-num">ओवी 466</span>
+  <span><span class="deva verse-first">कार्याकार्यविवेकीं ।</span></span>
+</a>
+<a class="verse-link" href="ovi-467.html">
+  <span class="verse-num">ओवी 467</span>
+  <span><span class="deva verse-first">मग कृत्यपणें खरें निगे ।</span></span>
+</a>
+<a class="verse-link" href="ovi-468.html">
+  <span class="verse-num">ओवी 468</span>
+  <span><span class="deva verse-first">जे विश्वप्रामाण्याची मुदी ।</span></span>
+</a>
+<a class="verse-link" href="ovi-469.html">
+  <span class="verse-num">ओवी 469</span>
+  <span><span class="deva verse-first">एवं आसुरवर्गु आघवा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-470.html">
+  <span class="verse-num">ओवी 470</span>
+  <span><span class="deva verse-first">इयावरी तो पंडूचा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-471.html">
+  <span class="verse-num">ओवी 471</span>
+  <span><span class="deva verse-first">संजयें व्यासाचिया निरोपा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-472.html">
+  <span class="verse-num">ओवी 472</span>
+  <span><span class="deva verse-first">तुम्ही संत माझिया कडा ।</span></span>
+</a>
+<a class="verse-link" href="ovi-473.html">
+  <span class="verse-num">ओवी 473</span>
+  <span><span class="deva verse-first">म्हणौनि निज अवधान ।</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-15/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous chapter</span><span class="bl-mr lang-mr">← मागील अध्याय</span></div><div>अध्याय पंधरावा</div></a><a class="next" href="../adhyaya-17/index.html"><div class="lbl"><span class="bl-en lang-en">Next chapter →</span><span class="bl-mr lang-mr">पुढील अध्याय →</span></div><div>अध्याय सतरावा</div></a></div>
+
+<div class="jayjay end deva">॥ ज्ञानेश्वर माउली ॥</div>
+<div class="footer"><span class="bl-en lang-en">Dnyaneshwari Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ज्ञानेश्वरी अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'dnyaneshwari-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>
